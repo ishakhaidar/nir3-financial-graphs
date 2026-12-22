@@ -815,8 +815,8 @@
     },
     {
       "path": "reports/MESSAGE_TO_SUPERVISOR_RU.md",
-      "bytes": 2026,
-      "sha256": "56c4899a9a9705eb0fa389f3870ec36366e7f9b17a35e370052b7aad015251f0"
+      "bytes": 1872,
+      "sha256": "07fe276edcee4bb18dd65aeeba07cc731f70a3393fb1da322f5af2384ac88553"
     },
     {
       "path": "reports/NIR3_хайдар исхак.docx",
@@ -833,5 +833,6 @@
       "bytes": 2332,
       "sha256": "6260a6ae0873451e857bd25138c31b6939d4d8037ead7b4ec70a482b43429787"
     }
-  ]
+  ],
+  "repository_visibility": "public"
 }
