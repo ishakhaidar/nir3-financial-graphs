@@ -1,6 +1,12 @@
 {
   "snapshot_date": "2026-12-22",
-  "report_source_sha256": "fec7e24b6a054c7aa87f2977983ec88e1037a6124d327c08a43d3f53bf9e06c4",
+  "original_student_report_sha256": "fec7e24b6a054c7aa87f2977983ec88e1037a6124d327c08a43d3f53bf9e06c4",
+  "report_ready_sha256": "8269a7cc030ce03b9abd439bb43541870793aecacd2cedc131c4823a3984ed40",
+  "report_changes": [
+    "closing_quote",
+    "date_punctuation",
+    "russian_genitive"
+  ],
   "files": [
     {
       "path": ".gitignore",
@@ -804,23 +810,28 @@
     },
     {
       "path": "README.md",
-      "bytes": 1761,
-      "sha256": "be584e2333206270918bd25de4c228ecc92e6c636df90eb590b94632313b9c50"
+      "bytes": 1896,
+      "sha256": "b54d2c138341d94d6b24c29d1b9b82d24b0e51c1e94fce88afc8d560458462b4"
+    },
+    {
+      "path": "reports/MESSAGE_TO_SUPERVISOR_RU.md",
+      "bytes": 2026,
+      "sha256": "56c4899a9a9705eb0fa389f3870ec36366e7f9b17a35e370052b7aad015251f0"
     },
     {
       "path": "reports/NIR3_хайдар исхак.docx",
-      "bytes": 1427057,
-      "sha256": "fec7e24b6a054c7aa87f2977983ec88e1037a6124d327c08a43d3f53bf9e06c4"
+      "bytes": 1256078,
+      "sha256": "8269a7cc030ce03b9abd439bb43541870793aecacd2cedc131c4823a3984ed40"
     },
     {
       "path": "reports/NIR3_хайдар исхак.pdf",
-      "bytes": 2263377,
-      "sha256": "fefa6babd25fbfdf7bcef291ca0974b244d6ba14d22453079c3d28d7a93f7826"
+      "bytes": 2263372,
+      "sha256": "866bfba7af670f76582cfb0baae6d81ad9bdb4cacd86b067f97dfd117e6af6ac"
     },
     {
       "path": "reports/REPORT_STATUS_RU.md",
-      "bytes": 2060,
-      "sha256": "6ce1bc3c11025b0ab8d1a6d8a27272f17690169efe98b2069841e2407d6f0899"
+      "bytes": 2332,
+      "sha256": "6260a6ae0873451e857bd25138c31b6939d4d8037ead7b4ec70a482b43429787"
     }
   ]
 }

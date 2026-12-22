@@ -5,6 +5,7 @@
 Тема ВКР: «Исследование методов применения динамических графов для анализа взаимосвязей финансовых инструментов и оптимизации инвестиционного портфеля».
 
 - **Последний отчёт студента:** [Word](reports/NIR3_хайдар%20исхак.docx) и [PDF](reports/NIR3_хайдар%20исхак.pdf).
+- **Готовое сообщение руководителю:** [MESSAGE_TO_SUPERVISOR_RU.md](reports/MESSAGE_TO_SUPERVISOR_RU.md).
 - **Статус версии и замечания:** [REPORT_STATUS_RU.md](reports/REPORT_STATUS_RU.md).
 - **Код, тесты, инструкции, исходники иллюстраций и материалы отчётов:** [finance_graph_project](finance_graph_project/README.md).
 - **Контрольные суммы файлов:** [BACKUP_MANIFEST.json](BACKUP_MANIFEST.json).
