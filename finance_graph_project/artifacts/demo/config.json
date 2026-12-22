@@ -1,0 +1,31 @@
+{
+  "window": 60,
+  "rebalance": 20,
+  "penalty": 1.0,
+  "threshold": 0.5,
+  "cost_bps": 10.0,
+  "execution_lag": 1,
+  "annualization": 252,
+  "risk_free_rate": 0.0,
+  "assets": [
+    "DEMO_A",
+    "DEMO_B",
+    "DEMO_C",
+    "DEMO_D",
+    "DEMO_E"
+  ],
+  "covariance": "LedoitWolf",
+  "initial_nav": 1.0,
+  "final_liquidation": false,
+  "data_source": "synthetic_demo",
+  "scientific_evidence": false,
+  "input_sha256": "bb3ea2afbbfdf622711dcf8624e74522e682ea34d82c361dadfee0e75e140363",
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "networkx": "3.7",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.10.0",
+    "streamlit": "1.68.0"
+  }
+}

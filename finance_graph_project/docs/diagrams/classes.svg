@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="475.2pt" height="374.4pt" viewBox="0 0 475.2 374.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-13T14:37:54.570370</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 374.4 
+L 475.2 374.4 
+L 475.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 9.36 173.290909 
+L 209.52 173.290909 
+L 209.52 11.945455 
+L 9.36 11.945455 
+z
+" clip-path="url(#pb924d45109)" style="fill: #f5f7f9; stroke: #172b3a; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 259.2 203.890909 
+L 465.84 203.890909 
+L 465.84 11.945455 
+L 259.2 11.945455 
+z
+" clip-path="url(#pb924d45109)" style="fill: #f5f7f9; stroke: #172b3a; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 257.201763 112.090909 
+Q 234.360557 112.090909 212.525582 112.090909 
+" clip-path="url(#pb924d45109)" style="fill: none; stroke: #172b3a; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 216.525582 114.090909 
+L 212.525582 112.090909 
+L 216.525582 110.090909 
+" clip-path="url(#pb924d45109)" style="fill: none; stroke: #172b3a; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 9.36 351.327273 
+L 209.52 351.327273 
+L 209.52 209.454545 
+L 9.36 209.454545 
+z
+" clip-path="url(#pb924d45109)" style="fill: #f5f7f9; stroke: #172b3a; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 259.2 279 
+L 465.84 279 
+L 465.84 248.4 
+L 259.2 248.4 
+z
+" clip-path="url(#pb924d45109)" style="fill: #f5f7f9; stroke: #172b3a; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 259.2 345.763636 
+L 465.84 345.763636 
+L 465.84 315.163636 
+L 259.2 315.163636 
+z
+" clip-path="url(#pb924d45109)" style="fill: #f5f7f9; stroke: #172b3a; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 356.4 306.818182 
+L 368.64 306.818182 
+L 362.52 315.163636 
+z
+" clip-path="url(#pb924d45109)" style="fill: #ffffff; stroke: #172b3a; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 9.36 38.650909 
+L 209.52 38.650909 
+" clip-path="url(#pb924d45109)" style="fill: none; stroke: #172b3a; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 259.2 38.650909 
+L 465.84 38.650909 
+" clip-path="url(#pb924d45109)" style="fill: none; stroke: #172b3a; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 9.36 236.16 
+L 209.52 236.16 
+" clip-path="url(#pb924d45109)" style="fill: none; stroke: #172b3a; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 362.52 279 
+L 362.52 306.818182 
+" clip-path="url(#pb924d45109)" style="fill: none; stroke: #172b3a; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="109.44" y="27.339865" transform="rotate(-0 109.44 27.339865)">Snapshot</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(18 58.017528)">start, end: Timestamp</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(18 73.739403)">correlation: DataFrame</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(18 87.717528)">graph: Graph</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(18 102.980263)">added, removed: set</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(18 117.292372)">sign_changed: set</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(18 132.142372)">undefined_pairs: int</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="362.52" y="27.339865" transform="rotate(-0 362.52 27.339865)">GraphPortfolioResult</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(267.84 58.017528)">weights: Series</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(267.84 73.739403)">covariance: DataFrame</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(267.84 87.717528)">snapshot: Snapshot</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(267.84 102.429013)">exposure: DataFrame</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(267.84 118.289403)">variance: float</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(267.84 132.142372)">graph_penalty: float</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(267.84 147.117528)">objective, scale: float</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(267.84 161.842372)">solver_message: str</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle" x="234" y="104.858182" transform="rotate(-0 234 104.858182)">1</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="109.44" y="224.848956" transform="rotate(-0 109.44 224.848956)">BacktestResult</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(18 255.526619)">daily: DataFrame</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(18 270.376619)">weights: DataFrame</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(18 286.098494)">rebalances: DataFrame</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(18 300.948494)">metrics: DataFrame</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(18 314.926619)">config: dict</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(310.493672 215.366165)">BacktestResult хранит</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(318.474141 227.907102)">сводные таблицы,</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'" transform="translate(308.706328 239.742805)">а не объекты расчёта.</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="362.52" y="266.321406" transform="rotate(-0 362.52 266.321406)">GraphOptimizationError</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="362.52" y="334.191761" transform="rotate(-0 362.52 334.191761)">ValueError</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start" x="374.4" y="301.793462" transform="rotate(-0 374.4 301.793462)">наследование</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pb924d45109">
+   <rect x="3.6" y="3.6" width="468" height="367.2"/>
+  </clipPath>
+ </defs>
+</svg>

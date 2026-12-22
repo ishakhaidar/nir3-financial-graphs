@@ -1,0 +1,33 @@
+classDiagram
+    class Snapshot {
+        +Timestamp start
+        +Timestamp end
+        +DataFrame correlation
+        +Graph graph
+        +set added
+        +set removed
+        +set sign_changed
+        +int undefined_pairs
+    }
+    class GraphPortfolioResult {
+        +Series weights
+        +DataFrame covariance
+        +Snapshot snapshot
+        +DataFrame exposure
+        +float variance
+        +float graph_penalty
+        +float objective
+        +float scale
+        +str solver_message
+    }
+    class BacktestResult {
+        +DataFrame daily
+        +DataFrame weights
+        +DataFrame rebalances
+        +DataFrame metrics
+        +dict config
+    }
+    class GraphOptimizationError
+    class ValueError
+    GraphPortfolioResult --> "1" Snapshot : snapshot
+    GraphOptimizationError --|> ValueError

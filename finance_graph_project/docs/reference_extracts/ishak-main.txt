@@ -1,0 +1,1611 @@
+ishak-main/
+ishak-main/finance_graph_project/
+ishak-main/finance_graph_project/README.md
+ishak-main/finance_graph_project/__pycache__/
+ishak-main/finance_graph_project/__pycache__/app.cpython-311.pyc
+ishak-main/finance_graph_project/app.py
+ishak-main/finance_graph_project/requirements.txt
+ishak-main/finance_graph_project/src/
+ishak-main/finance_graph_project/src/__init__.py
+ishak-main/finance_graph_project/src/__pycache__/
+ishak-main/finance_graph_project/src/__pycache__/__init__.cpython-311.pyc
+ishak-main/finance_graph_project/src/__pycache__/__init__.cpython-314.pyc
+ishak-main/finance_graph_project/src/__pycache__/correlation.cpython-311.pyc
+ishak-main/finance_graph_project/src/__pycache__/correlation.cpython-314.pyc
+ishak-main/finance_graph_project/src/__pycache__/data_cleaning.cpython-311.pyc
+ishak-main/finance_graph_project/src/__pycache__/data_cleaning.cpython-314.pyc
+ishak-main/finance_graph_project/src/__pycache__/data_loader.cpython-311.pyc
+ishak-main/finance_graph_project/src/__pycache__/data_loader.cpython-314.pyc
+ishak-main/finance_graph_project/src/__pycache__/graph_viz.cpython-311.pyc
+ishak-main/finance_graph_project/src/__pycache__/graph_viz.cpython-314.pyc
+ishak-main/finance_graph_project/src/__pycache__/i18n.cpython-311.pyc
+ishak-main/finance_graph_project/src/__pycache__/i18n.cpython-314.pyc
+ishak-main/finance_graph_project/src/__pycache__/portfolio.cpython-311.pyc
+ishak-main/finance_graph_project/src/__pycache__/portfolio.cpython-314.pyc
+ishak-main/finance_graph_project/src/correlation.py
+ishak-main/finance_graph_project/src/data_cleaning.py
+ishak-main/finance_graph_project/src/data_loader.py
+ishak-main/finance_graph_project/src/graph_viz.py
+ishak-main/finance_graph_project/src/i18n.py
+ishak-main/finance_graph_project/src/portfolio.py
+FILE ishak-main/finance_graph_project/README.md
+# Finance Graph Analyzer
+
+Интерактивная система финансовой аналитики для анализа фондового рынка, корреляционного моделирования, визуализации сетевых графов и оптимизации инвестиционного портфеля.
+
+# Академический контекст
+
+Проект разработан в рамках магистерской научно-исследовательской работы (НИР-2).
+
+Основная цель проекта — применение методов:
+
+- количественных финансов;
+- анализа финансовых рынков;
+- корреляционного анализа;
+- сетевого анализа;
+- оптимизации инвестиционных портфелей;
+- интерактивной визуализации финансовых данных.
+
+Проект ориентирован на академические исследования и демонстрацию современных методов финансовой аналитики.
+
+# Основные возможности
+
+## Анализ рынка
+
+- Анализ исторических цен акций
+- Визуализация Adjusted Close
+- Нормализованное сравнение активов
+- Анализ накопленной доходности
+
+## Корреляционный анализ
+
+- Heatmap корреляций
+- Матрица корреляций
+- Таблица сильнейших корреляций
+
+## Сетевой граф
+
+- Динамический финансовый граф
+- Анализ связей между активами
+- Визуализация центральности узлов
+- Интерактивное отображение связей
+
+## Оптимизация портфеля
+
+- Maximum Sharpe Ratio
+- Efficient Frontier
+- Анализ риска и доходности
+- Оптимальные веса активов
+
+## Интерфейс
+
+- Современный Dark UI
+- Поддержка английского языка
+- Поддержка русского языка
+- Streamlit-интерфейс
+
+# Поддерживаемые рынки
+
+## US Market
+
+- AAPL
+- MSFT
+- GOOGL
+- AMZN
+- META
+- NVDA
+- JPM
+- V
+
+## Russian Market (Experimental)
+
+- SBER.ME
+- GAZP.ME
+- LKOH.ME
+- ROSN.ME
+
+Примечание:
+
+```text
+.ME = Moscow Exchange
+```
+
+Для анализа российского рынка в системе предусмотрен экспериментальный режим Russian Market.
+В связи с ограниченной доступностью российских данных через Yahoo Finance, дальнейшим направлением развития является интеграция с официальным MOEX ISS API.
+
+Российский рынок работает в экспериментальном режиме
+
+Из-за ограничений Yahoo Finance некоторые российские тикеры могут быть временно недоступны.
+
+# Используемые технологии
+
+- Python
+- Streamlit
+- Plotly
+- Pandas
+- NumPy
+- NetworkX
+- PyPortfolioOpt
+- yFinance
+- Matplotlib
+
+# Структура проекта
+
+```text
+finance_graph_project/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+│
+├── src/
+│   ├── data_loader.py
+│   ├── correlation.py
+│   ├── graph_viz.py
+│   ├── portfolio.py
+│   └── utils.py
+│
+├── assets/
+│   └── screenshots/
+│
+└── .venv/
+```
+
+# Запуск приложения
+
+```bash
+streamlit run app.py
+```
+
+После запуска приложение будет доступно по адресу:
+
+```text
+http://localhost:8501
+```
+
+# Использование
+
+1. Выберите рынок:
+   - US Market
+   - Russian Market
+   - Custom
+
+2. Выберите акции для анализа.
+
+3. Настройте:
+   - временной диапазон;
+   - порог корреляции;
+   - параметры портфеля.
+
+4. Нажмите кнопку:
+
+```text
+Load & Analyze
+```
+
+# Основные аналитические модули
+
+## Overview
+
+- История цен
+- Нормализованная доходность
+- Сводная статистика
+- Накопленная доходность
+
+## Correlation Analysis
+
+- Матрица корреляций
+- Heatmap визуализация
+- Анализ взаимосвязей
+
+## Network Graph
+
+- Динамический финансовый граф
+- Анализ связности
+- Центральность узлов
+
+## Portfolio Optimization
+
+- Efficient Frontier
+- Коэффициент Шарпа
+- Анализ риска
+- Оптимальные веса активов
+
+# Обработка данных
+
+Система включает:
+
+- обработку пропущенных значений;
+- фильтрацию NaN и Inf;
+- корректировку цен;
+- обработку stock split;
+- проверку устойчивости оптимизации.
+
+# Ограничения
+
+- Российские данные могут быть временно недоступны через Yahoo Finance.
+- Качество данных зависит от внешних API.
+- Проект не предназначен для реальной торговли.
+
+# Возможные улучшения
+
+- Интеграция MOEX API
+- Поддержка данных в реальном времени
+- Машинное обучение
+- Monte Carlo симуляции
+- Продвинутые риск-модели
+
+# Заключение
+
+Finance Graph Analyzer демонстрирует методы:
+
+- количественных финансов;
+- сетевого анализа;
+- корреляционного анализа;
+- оптимизации инвестиционного портфеля;
+- интерактивной визуализации данных.
+
+Проект подходит для:
+
+- НИР-2;
+- академических презентаций;
+- исследовательских проектов;
+- образовательных целей.
+
+# Автор
+
+Магистерская научно-исследовательская работа (НИР-2)
+
+Finance Graph Analyzer
+
+FILE ishak-main/finance_graph_project/app.py
+"""Streamlit app for financial graph analysis and portfolio optimization."""
+
+from datetime import date, timedelta
+
+import plotly.express as px
+import streamlit as st
+
+from src.correlation import compute_correlation, correlation_heatmap, top_correlations
+from src.data_cleaning import DataValidationError
+from src.data_loader import (
+    TickerLoadError,
+    load_stock_data,
+    parse_tickers,
+    summarize_prices,
+)
+from src.graph_viz import (
+    build_correlation_graph,
+    correlation_network_figure,
+    graph_metrics,
+)
+from src.i18n import (
+    LANGUAGE_LABELS,
+    init_language,
+    strategy_label,
+    t,
+)
+from src.portfolio import (
+    PortfolioOptimizationError,
+    discrete_allocation,
+    efficient_frontier_figure,
+    optimize_portfolio,
+    weights_bar_chart,
+)
+
+DEFAULT_TICKERS = "AAPL, MSFT, GOOGL, AMZN, META, NVDA, JPM, V, UNH, XOM"
+US_PRESET_TICKERS = DEFAULT_TICKERS
+RU_PRESET_TICKERS = "SBER.ME, GAZP.ME, LKOH.ME, ROSN.ME"
+
+TICKER_PRESETS = {
+    "us": US_PRESET_TICKERS,
+    "ru": RU_PRESET_TICKERS,
+}
+
+PRESET_LABEL_KEYS = {
+    "us": "preset_us",
+    "ru": "preset_ru",
+    "custom": "preset_custom",
+}
+
+
+def uses_russian_tickers(tickers: list[str]) -> bool:
+    """Return True if any ticker uses the Moscow Exchange .ME suffix."""
+    return any(ticker.endswith(".ME") for ticker in tickers)
+
+
+def _init_ticker_state() -> None:
+    """Initialize ticker input and preset selection in session state."""
+    if "tickers_raw" not in st.session_state:
+        st.session_state["tickers_raw"] = US_PRESET_TICKERS
+    if "ticker_preset" not in st.session_state:
+        st.session_state["ticker_preset"] = "us"
+
+
+init_language()
+_init_ticker_state()
+
+st.set_page_config(
+    page_title=t("page_title"),
+    page_icon="📈",
+    layout="wide",
+    initial_sidebar_state="expanded",
+)
+
+
+def render_ticker_input() -> str:
+    """Render preset selector and ticker text area."""
+    preset = st.sidebar.selectbox(
+        t("ticker_preset_label"),
+        options=list(PRESET_LABEL_KEYS.keys()),
+        format_func=lambda key: t(PRESET_LABEL_KEYS[key]),
+        key="ticker_preset",
+    )
+
+    if preset in TICKER_PRESETS:
+        st.session_state["tickers_raw"] = TICKER_PRESETS[preset]
+
+    st.sidebar.caption(t("me_exchange_note"))
+    return st.sidebar.text_area(
+        t("stock_tickers"),
+        height=100,
+        key="tickers_raw",
+    )
+
+
+def render_language_selector() -> None:
+    """Render the sidebar language selector."""
+    st.sidebar.selectbox(
+        t("language_label"),
+        options=list(LANGUAGE_LABELS.keys()),
+        format_func=lambda code: LANGUAGE_LABELS[code],
+        key="language",
+    )
+
+
+def render_sidebar() -> dict:
+    """Render sidebar controls and return user settings."""
+    render_language_selector()
+    st.sidebar.header(t("configuration"))
+
+    tickers_raw = render_ticker_input()
+
+    col1, col2 = st.sidebar.columns(2)
+    with col1:
+        start_date = st.date_input(
+            t("start_date"),
+            value=date.today() - timedelta(days=365 * 3),
+        )
+    with col2:
+        end_date = st.date_input(t("end_date"), value=date.today())
+
+    st.sidebar.subheader(t("graph_settings"))
+    corr_threshold = st.sidebar.slider(
+        t("corr_threshold"),
+        min_value=0.0,
+        max_value=1.0,
+        value=0.5,
+        step=0.05,
+    )
+
+    st.sidebar.subheader(t("portfolio_settings"))
+    strategy = st.sidebar.selectbox(
+        t("optimization_strategy"),
+        options=["max_sharpe", "min_volatility", "efficient_risk"],
+        format_func=strategy_label,
+    )
+    risk_free_rate = st.sidebar.number_input(
+        t("risk_free_rate"),
+        min_value=0.0,
+        max_value=0.15,
+        value=0.04,
+        step=0.005,
+        format="%.3f",
+    )
+    portfolio_value = st.sidebar.number_input(
+        t("portfolio_value"),
+        min_value=1000,
+        max_value=10_000_000,
+        value=100_000,
+        step=5000,
+    )
+
+    load_btn = st.sidebar.button(
+        t("load_analyze"),
+        type="primary",
+        use_container_width=True,
+    )
+
+    return {
+        "tickers_raw": tickers_raw,
+        "start_date": start_date,
+        "end_date": end_date,
+        "corr_threshold": corr_threshold,
+        "strategy": strategy,
+        "risk_free_rate": risk_free_rate,
+        "portfolio_value": portfolio_value,
+        "load_btn": load_btn,
+    }
+
+
+def render_getting_started() -> None:
+    """Render onboarding instructions in the active language."""
+    button = t("load_analyze")
+    st.markdown(
+        f"""
+        ### {t("getting_started_title")}
+        1. {t("getting_started_step1")}
+        2. {t("getting_started_step2")}
+        3. {t("getting_started_step3")}
+        4. {t("getting_started_step4")}
+        5. {t("getting_started_step5", button=button)}
+        """
+    )
+
+
+def main() -> None:
+    st.title(t("app_title"))
+    st.markdown(t("app_description"))
+
+    settings = render_sidebar()
+
+    if settings["load_btn"]:
+        tickers = parse_tickers(settings["tickers_raw"])
+        ru_context = (
+            st.session_state.get("ticker_preset") == "ru"
+            or uses_russian_tickers(tickers)
+        )
+        try:
+            with st.spinner(t("downloading")):
+                prices, returns, failed_tickers = load_stock_data(
+                    tickers,
+                    settings["start_date"],
+                    settings["end_date"],
+                )
+            st.session_state["prices"] = prices
+            st.session_state["returns"] = returns
+            st.session_state["tickers"] = list(prices.columns)
+            if failed_tickers:
+                if uses_russian_tickers(failed_tickers):
+                    st.warning(t("ru_market_unavailable"))
+                st.warning(t("tickers_partial_fail", failed=", ".join(failed_tickers)))
+            st.success(
+                t(
+                    "loaded_success",
+                    tickers=len(prices.columns),
+                    days=len(prices),
+                )
+            )
+        except (ValueError, DataValidationError, TickerLoadError) as exc:
+            failed_tickers = getattr(exc, "failed_tickers", [])
+            if ru_context:
+                st.warning(t("ru_market_unavailable"))
+                if failed_tickers:
+                    st.warning(
+                        t("tickers_partial_fail", failed=", ".join(failed_tickers))
+                    )
+            else:
+                st.error(t("load_failed", error=exc))
+
+    if "prices" not in st.session_state:
+        st.info(t("configure_info", button=t("load_analyze")))
+        render_getting_started()
+        return
+
+    prices = st.session_state["prices"]
+    returns = st.session_state["returns"]
+    corr = compute_correlation(returns)
+
+    tab_overview, tab_corr, tab_graph, tab_portfolio = st.tabs(
+        [
+            t("tab_overview"),
+            t("tab_correlation"),
+            t("tab_network"),
+            t("tab_portfolio"),
+        ]
+    )
+
+    with tab_overview:
+        st.subheader(t("price_history"))
+        st.plotly_chart(
+            px.line(
+                prices,
+                title=t("adjusted_close"),
+                labels={"value": t("price_label"), "variable": t("ticker")},
+            ).update_layout(height=450, legend=dict(orientation="h", y=-0.15)),
+            use_container_width=True,
+        )
+
+        col_a, col_b = st.columns(2)
+        with col_a:
+            st.subheader(t("summary_statistics"))
+            st.dataframe(summarize_prices(prices), use_container_width=True)
+        with col_b:
+            st.subheader(t("cumulative_returns"))
+            cum_returns = (1 + returns).cumprod() - 1
+            st.plotly_chart(
+                px.line(
+                    cum_returns * 100,
+                    title=t("cumulative_returns_pct"),
+                    labels={"value": t("return_pct"), "variable": t("ticker")},
+                ).update_layout(height=350),
+                use_container_width=True,
+            )
+
+    with tab_corr:
+        st.subheader(t("correlation_analysis"))
+        col1, col2 = st.columns([3, 2])
+        with col1:
+            st.plotly_chart(correlation_heatmap(corr), use_container_width=True)
+        with col2:
+            st.markdown(t("strongest_correlations"))
+            st.dataframe(top_correlations(corr, n=15), use_container_width=True, hide_index=True)
+
+        st.markdown(t("full_correlation_matrix"))
+        st.dataframe(corr.style.background_gradient(cmap="RdBu_r", vmin=-1, vmax=1))
+
+    with tab_graph:
+        st.subheader(t("dynamic_network"))
+        threshold = settings["corr_threshold"]
+        G = build_correlation_graph(corr, threshold)
+
+        metrics = graph_metrics(G)
+        m1, m2, m3, m4 = st.columns(4)
+        m1.metric(t("nodes"), metrics["nodes"])
+        m2.metric(t("edges"), metrics["edges"])
+        m3.metric(t("density"), metrics["density"])
+        m4.metric(t("avg_degree"), metrics["avg_degree"])
+
+        st.plotly_chart(
+            correlation_network_figure(G, corr, threshold),
+            use_container_width=True,
+        )
+
+        st.caption(t("network_caption"))
+
+    with tab_portfolio:
+        st.subheader(t("portfolio_optimization"))
+
+        try:
+            weights, metrics = optimize_portfolio(
+                prices,
+                returns,
+                settings["strategy"],
+                settings["risk_free_rate"],
+            )
+        except PortfolioOptimizationError as exc:
+            st.error(t("optimization_failed", error=exc))
+            st.info(t("optimization_hint"))
+            return
+
+        c1, c2, c3 = st.columns(3)
+        c1.metric(t("expected_return"), f"{metrics['expected_annual_return']:.2%}")
+        c2.metric(t("annual_volatility"), f"{metrics['annual_volatility']:.2%}")
+        c3.metric(t("sharpe_ratio"), f"{metrics['sharpe_ratio']:.3f}")
+
+        col_left, col_right = st.columns(2)
+        with col_left:
+            st.plotly_chart(weights_bar_chart(weights), use_container_width=True)
+        with col_right:
+            try:
+                st.plotly_chart(
+                    efficient_frontier_figure(
+                        prices, returns, settings["risk_free_rate"]
+                    ),
+                    use_container_width=True,
+                )
+            except PortfolioOptimizationError as exc:
+                st.warning(t("frontier_unavailable", error=exc))
+
+        st.subheader(t("discrete_allocation"))
+        alloc_df = discrete_allocation(weights, prices, settings["portfolio_value"])
+        st.dataframe(alloc_df, use_container_width=True, hide_index=True)
+
+
+if __name__ == "__main__":
+    main()
+
+FILE ishak-main/finance_graph_project/requirements.txt
+streamlit>=1.32.0
+yfinance>=0.2.36
+pandas>=2.0.0
+numpy>=1.24.0
+networkx>=3.2
+plotly>=5.18.0
+PyPortfolioOpt>=1.5.5
+scipy>=1.11.0
+
+FILE ishak-main/finance_graph_project/src/__init__.py
+"""Finance graph analysis and portfolio optimization package."""
+
+FILE ishak-main/finance_graph_project/src/correlation.py
+"""Correlation analysis utilities."""
+
+import numpy as np
+import pandas as pd
+import plotly.express as px
+import plotly.graph_objects as go
+
+from src.data_cleaning import clean_returns
+from src.i18n import t
+
+
+def compute_correlation(returns: pd.DataFrame) -> pd.DataFrame:
+    """Compute Pearson correlation matrix of returns."""
+    clean = clean_returns(returns)
+    corr = clean.corr()
+    corr = corr.replace([np.inf, -np.inf], np.nan).fillna(0.0)
+    for ticker in corr.columns:
+        corr.loc[ticker, ticker] = 1.0
+    return corr
+
+
+def correlation_heatmap(corr: pd.DataFrame) -> go.Figure:
+    """Build an interactive correlation heatmap."""
+    fig = px.imshow(
+        corr,
+        text_auto=".2f",
+        color_continuous_scale="RdBu_r",
+        zmin=-1,
+        zmax=1,
+        aspect="auto",
+        title=t("return_correlation_matrix"),
+    )
+    fig.update_layout(
+        xaxis_title="",
+        yaxis_title="",
+        coloraxis_colorbar=dict(title=t("correlation")),
+        height=500,
+    )
+    return fig
+
+
+def top_correlations(corr: pd.DataFrame, n: int = 10) -> pd.DataFrame:
+    """Return the top N absolute pairwise correlations (excluding diagonal)."""
+    pairs = []
+    tickers = corr.columns.tolist()
+    for i, a in enumerate(tickers):
+        for j in range(i + 1, len(tickers)):
+            b = tickers[j]
+            pairs.append(
+                {
+                    "Ticker A": a,
+                    "Ticker B": b,
+                    "Correlation": corr.loc[a, b],
+                    "Abs Correlation": abs(corr.loc[a, b]),
+                }
+            )
+    df = pd.DataFrame(pairs).sort_values("Abs Correlation", ascending=False).head(n)
+    df = df.drop(columns="Abs Correlation").reset_index(drop=True)
+    return df.rename(
+        columns={
+            "Ticker A": t("ticker_a"),
+            "Ticker B": t("ticker_b"),
+            "Correlation": t("correlation"),
+        }
+    )
+
+FILE ishak-main/finance_graph_project/src/data_cleaning.py
+"""Data cleaning and validation for financial time series."""
+
+import numpy as np
+import pandas as pd
+
+
+class DataValidationError(ValueError):
+    """Raised when financial data fails validation checks."""
+
+
+def _replace_non_finite(df: pd.DataFrame) -> pd.DataFrame:
+    """Replace ±Inf with NaN."""
+    return df.replace([np.inf, -np.inf], np.nan)
+
+
+def clean_prices(prices: pd.DataFrame, min_rows: int = 30) -> pd.DataFrame:
+    """
+    Clean price data: drop invalid tickers, fill small gaps, remove bad rows.
+
+    Tickers with zero/negative prices or insufficient history are removed.
+    """
+    if prices.empty:
+        raise DataValidationError("Price data is empty.")
+
+    cleaned = _replace_non_finite(prices.copy())
+    cleaned = cleaned.dropna(how="all", axis=0).dropna(how="all", axis=1)
+
+    valid_cols: list[str] = []
+    for col in cleaned.columns:
+        series = cleaned[col].dropna()
+        if len(series) < min_rows:
+            continue
+        if (series <= 0).any():
+            continue
+        valid_cols.append(col)
+
+    if not valid_cols:
+        raise DataValidationError(
+            "No tickers with sufficient positive price history. "
+            "Check tickers and date range."
+        )
+
+    cleaned = cleaned[valid_cols]
+    cleaned = cleaned.ffill(limit=5).bfill(limit=5)
+    cleaned = cleaned.dropna(how="any", axis=0)
+
+    if len(cleaned) < min_rows:
+        raise DataValidationError(
+            f"Need at least {min_rows} aligned price observations after cleaning."
+        )
+
+    return cleaned
+
+
+def compute_returns(prices: pd.DataFrame, min_rows: int = 30) -> pd.DataFrame:
+    """Compute daily returns from cleaned prices and drop invalid rows."""
+    returns = prices.pct_change()
+    return clean_returns(returns, min_rows=min_rows, min_assets=2)
+
+
+def clean_returns(
+    returns: pd.DataFrame,
+    min_rows: int = 30,
+    min_assets: int = 2,
+) -> pd.DataFrame:
+    """
+    Clean return data for analysis and optimization.
+
+    Removes columns with NaN/Inf, zero variance, or insufficient data,
+    then drops rows that are not fully aligned across remaining assets.
+    """
+    if returns.empty:
+        raise DataValidationError("Return data is empty.")
+
+    cleaned = _replace_non_finite(returns.copy())
+
+    valid_cols: list[str] = []
+    for col in cleaned.columns:
+        series = cleaned[col].dropna()
+        if len(series) < min_rows:
+            continue
+        if series.std() == 0 or np.isclose(series.std(), 0):
+            continue
+        if series.abs().max() > 5.0:
+            continue
+        valid_cols.append(col)
+
+    if len(valid_cols) < min_assets:
+        raise DataValidationError(
+            f"Need at least {min_assets} assets with {min_rows}+ valid return "
+            "observations and non-zero variance."
+        )
+
+    cleaned = cleaned[valid_cols].dropna(how="any", axis=0)
+
+    if len(cleaned) < min_rows:
+        raise DataValidationError(
+            f"Need at least {min_rows} aligned return observations after cleaning."
+        )
+
+    if not np.isfinite(cleaned.values).all():
+        raise DataValidationError("Return data still contains non-finite values.")
+
+    return cleaned
+
+
+def validate_covariance(cov: pd.DataFrame) -> pd.DataFrame:
+    """
+    Ensure the covariance matrix is finite, symmetric, and positive semi-definite.
+
+    A small ridge term is added to the diagonal if eigenvalues are negative.
+    """
+    if cov.empty:
+        raise DataValidationError("Covariance matrix is empty.")
+
+    if cov.isna().any().any() or not np.isfinite(cov.values).all():
+        raise DataValidationError(
+            "Covariance matrix contains NaN or Inf values. "
+            "Try a longer date range or fewer tickers."
+        )
+
+    sym = (cov + cov.T) / 2
+    eigenvalues = np.linalg.eigvalsh(sym.values)
+    min_eig = eigenvalues.min()
+
+    if min_eig < 0:
+        ridge = (-min_eig + 1e-8) * np.eye(len(sym))
+        sym = sym + ridge
+
+    return sym
+
+FILE ishak-main/finance_graph_project/src/data_loader.py
+"""Stock data loading via yfinance."""
+
+from datetime import date
+
+import pandas as pd
+import yfinance as yf
+
+from src.data_cleaning import DataValidationError, clean_prices, compute_returns
+from src.i18n import t as translate
+
+
+class TickerLoadError(ValueError):
+    """Raised when no ticker data could be loaded."""
+
+    def __init__(self, message: str, failed_tickers: list[str] | None = None) -> None:
+        super().__init__(message)
+        self.failed_tickers = failed_tickers or []
+
+
+def parse_tickers(raw: str) -> list[str]:
+    """Parse comma-separated ticker string into a clean list."""
+    return [item.strip().upper() for item in raw.split(",") if item.strip()]
+
+
+def _download_single_ticker(
+    ticker: str,
+    start: date,
+    end: date,
+) -> pd.Series | None:
+    """Download adjusted close prices for a single ticker."""
+    data = yf.download(
+        ticker,
+        start=start.isoformat(),
+        end=end.isoformat(),
+        auto_adjust=True,
+        progress=False,
+    )
+
+    if data.empty or "Close" not in data.columns:
+        return None
+
+    close = data["Close"]
+    if isinstance(close, pd.DataFrame):
+        close = close.iloc[:, 0]
+
+    close = close.dropna()
+    if close.empty:
+        return None
+
+    close.name = ticker
+    return close
+
+
+def load_stock_data(
+    tickers: list[str],
+    start: date,
+    end: date,
+) -> tuple[pd.DataFrame, pd.DataFrame, list[str]]:
+    """
+    Download adjusted close prices and daily returns for the given tickers.
+
+    Returns
+    -------
+    prices : DataFrame
+        Adjusted close prices (columns = tickers, index = dates).
+    returns : DataFrame
+        Daily percentage returns.
+    failed_tickers : list[str]
+        Tickers that could not be loaded or were removed during cleaning.
+    """
+    if not tickers:
+        raise TickerLoadError("At least one ticker is required.")
+
+    failed_tickers: list[str] = []
+    price_series: dict[str, pd.Series] = {}
+
+    for ticker in tickers:
+        series = _download_single_ticker(ticker, start, end)
+        if series is None:
+            failed_tickers.append(ticker)
+        else:
+            price_series[ticker] = series
+
+    if not price_series:
+        raise TickerLoadError(
+            f"No valid data for tickers: {', '.join(failed_tickers)}",
+            failed_tickers=failed_tickers,
+        )
+
+    raw_prices = pd.DataFrame(price_series).sort_index()
+    requested = list(price_series.keys())
+
+    try:
+        prices = clean_prices(raw_prices)
+        returns = compute_returns(prices)
+    except DataValidationError as exc:
+        raise TickerLoadError(str(exc), failed_tickers=failed_tickers) from exc
+
+    for ticker in requested:
+        if ticker not in prices.columns and ticker not in failed_tickers:
+            failed_tickers.append(ticker)
+
+    return prices, returns, failed_tickers
+
+
+def summarize_prices(prices: pd.DataFrame) -> pd.DataFrame:
+    """Return summary statistics for price series."""
+    summary = pd.DataFrame(
+        {
+            "Start": prices.iloc[0],
+            "End": prices.iloc[-1],
+            "Min": prices.min(),
+            "Max": prices.max(),
+            "Mean": prices.mean(),
+            "Std Dev": prices.std(),
+            "Total Return %": ((prices.iloc[-1] / prices.iloc[0]) - 1) * 100,
+        }
+    ).T
+    return summary.round(2).rename(
+        index={
+            "Start": translate("stat_start"),
+            "End": translate("stat_end"),
+            "Min": translate("stat_min"),
+            "Max": translate("stat_max"),
+            "Mean": translate("stat_mean"),
+            "Std Dev": translate("stat_std_dev"),
+            "Total Return %": translate("stat_total_return"),
+        }
+    )
+
+FILE ishak-main/finance_graph_project/src/graph_viz.py
+"""Network graph visualization of stock correlations."""
+
+import networkx as nx
+import numpy as np
+import pandas as pd
+import plotly.graph_objects as go
+
+from src.i18n import t
+
+
+def build_correlation_graph(
+    corr: pd.DataFrame,
+    threshold: float,
+) -> nx.Graph:
+    """
+    Build an undirected graph where edges connect pairs with |correlation| >= threshold.
+    Edge weight = absolute correlation; sign stored as attribute.
+    """
+    G = nx.Graph()
+    tickers = corr.columns.tolist()
+    G.add_nodes_from(tickers)
+
+    for i, a in enumerate(tickers):
+        for j in range(i + 1, len(tickers)):
+            b = tickers[j]
+            value = corr.loc[a, b]
+            if abs(value) >= threshold:
+                G.add_edge(a, b, weight=abs(value), correlation=value)
+
+    return G
+
+
+def _spring_layout_positions(G: nx.Graph, seed: int = 42) -> dict:
+    """Compute 2-D node positions using a spring layout."""
+    if G.number_of_nodes() == 0:
+        return {}
+    return nx.spring_layout(G, seed=seed, k=1.5 / max(np.sqrt(G.number_of_nodes()), 1))
+
+
+def correlation_network_figure(
+    G: nx.Graph,
+    corr: pd.DataFrame,
+    threshold: float,
+) -> go.Figure:
+    """Render the correlation network as an interactive Plotly figure."""
+    if G.number_of_nodes() == 0:
+        fig = go.Figure()
+        fig.update_layout(
+            title=t("no_edges_threshold", threshold=threshold),
+            xaxis=dict(visible=False),
+            yaxis=dict(visible=False),
+            height=600,
+        )
+        return fig
+
+    pos = _spring_layout_positions(G)
+    tickers = list(G.nodes())
+
+    node_x = [pos[n][0] for n in tickers]
+    node_y = [pos[n][1] for n in tickers]
+    node_text = [
+        f"<b>{n}</b><br>{t('connections')}: {G.degree(n)}"
+        for n in tickers
+    ]
+
+    edge_traces = []
+    for u, v, data in G.edges(data=True):
+        x0, y0 = pos[u]
+        x1, y1 = pos[v]
+        corr_val = data.get("correlation", 0.0)
+        color = "rgba(46, 134, 71, 0.7)" if corr_val >= 0 else "rgba(198, 40, 40, 0.7)"
+        edge_traces.append(
+            go.Scatter(
+                x=[x0, x1, None],
+                y=[y0, y1, None],
+                mode="lines",
+                line=dict(width=1 + 4 * data.get("weight", 0.5), color=color),
+                hoverinfo="text",
+                hovertext=f"{u} – {v}<br>{t('corr_short')}: {corr_val:.3f}",
+                showlegend=False,
+            )
+        )
+
+    node_trace = go.Scatter(
+        x=node_x,
+        y=node_y,
+        mode="markers+text",
+        text=tickers,
+        textposition="top center",
+        hovertext=node_text,
+        hoverinfo="text",
+        marker=dict(
+            size=18 + 4 * np.array([G.degree(n) for n in tickers]),
+            color=[G.degree(n) for n in tickers],
+            colorscale="Viridis",
+            showscale=True,
+            colorbar=dict(title=t("degree")),
+            line=dict(width=1, color="white"),
+        ),
+        showlegend=False,
+    )
+
+    fig = go.Figure(data=edge_traces + [node_trace])
+    fig.update_layout(
+        title=t(
+            "network_title",
+            threshold=threshold,
+            nodes=G.number_of_nodes(),
+            edges=G.number_of_edges(),
+        ),
+        showlegend=False,
+        hovermode="closest",
+        xaxis=dict(showgrid=False, zeroline=False, showticklabels=False),
+        yaxis=dict(showgrid=False, zeroline=False, showticklabels=False),
+        plot_bgcolor="white",
+        height=650,
+        margin=dict(l=20, r=20, t=60, b=20),
+    )
+    return fig
+
+
+def graph_metrics(G: nx.Graph) -> dict:
+    """Compute basic network statistics."""
+    if G.number_of_nodes() == 0:
+        return {"nodes": 0, "edges": 0, "density": 0.0, "avg_degree": 0.0}
+
+    degrees = [d for _, d in G.degree()]
+    return {
+        "nodes": G.number_of_nodes(),
+        "edges": G.number_of_edges(),
+        "density": round(nx.density(G), 4),
+        "avg_degree": round(float(np.mean(degrees)), 2),
+        "components": nx.number_connected_components(G),
+    }
+
+FILE ishak-main/finance_graph_project/src/i18n.py
+"""Internationalization support for the Streamlit app."""
+
+from __future__ import annotations
+
+import streamlit as st
+
+DEFAULT_LANG = "en"
+
+LANGUAGE_LABELS = {
+    "en": "English",
+    "ru": "Русский",
+}
+
+TRANSLATIONS: dict[str, dict[str, str]] = {
+    "page_title": {
+        "en": "Finance Graph Analyzer",
+        "ru": "Анализатор финансовых графов",
+    },
+    "language_label": {"en": "Language", "ru": "Язык"},
+    "app_title": {
+        "en": "📈 Finance Graph Analyzer",
+        "ru": "📈 Анализатор финансовых графов",
+    },
+    "app_description": {
+        "en": "Analyze stock correlations as an interactive network graph "
+        "and optimize portfolios with **PyPortfolioOpt**.",
+        "ru": "Анализируйте корреляции акций в виде интерактивного графа сети "
+        "и оптимизируйте портфели с помощью **PyPortfolioOpt**.",
+    },
+    "configuration": {"en": "Configuration", "ru": "Настройки"},
+    "stock_tickers": {
+        "en": "Stock Tickers (comma-separated)",
+        "ru": "Тикеры акций (через запятую)",
+    },
+    "ticker_preset_label": {"en": "Market Preset", "ru": "Пресет рынка"},
+    "preset_us": {"en": "US Market", "ru": "Рынок США"},
+    "preset_ru": {
+        "en": "Russian Market (experimental)",
+        "ru": "Российский рынок (экспериментально)",
+    },
+    "preset_custom": {"en": "Custom", "ru": "Свой список"},
+    "me_exchange_note": {
+        "en": ".ME = Moscow Exchange · experimental Yahoo Finance support",
+        "ru": ".ME = Московская биржа · экспериментальная поддержка Yahoo Finance",
+    },
+    "ru_market_unavailable": {
+        "en": "Russian market data may be unavailable from Yahoo Finance.",
+        "ru": "Данные российского рынка могут быть недоступны через Yahoo Finance.",
+    },
+    "start_date": {"en": "Start Date", "ru": "Дата начала"},
+    "end_date": {"en": "End Date", "ru": "Дата окончания"},
+    "graph_settings": {"en": "Graph Settings", "ru": "Настройки графа"},
+    "corr_threshold": {
+        "en": "Correlation Threshold (|ρ|)",
+        "ru": "Порог корреляции (|ρ|)",
+    },
+    "portfolio_settings": {"en": "Portfolio Settings", "ru": "Настройки портфеля"},
+    "optimization_strategy": {
+        "en": "Optimization Strategy",
+        "ru": "Стратегия оптимизации",
+    },
+    "strategy_max_sharpe": {
+        "en": "Maximum Sharpe Ratio",
+        "ru": "Максимальный коэффициент Sharpe",
+    },
+    "strategy_min_volatility": {
+        "en": "Minimum Volatility",
+        "ru": "Минимальная волатильность",
+    },
+    "strategy_efficient_risk": {
+        "en": "Efficient Risk (15% vol target)",
+        "ru": "Эффективный риск (цель 15% вол.)",
+    },
+    "risk_free_rate": {
+        "en": "Risk-Free Rate (annual)",
+        "ru": "Безрисковая ставка (годовая)",
+    },
+    "portfolio_value": {
+        "en": "Portfolio Value ($)",
+        "ru": "Стоимость портфеля ($)",
+    },
+    "load_analyze": {"en": "Load & Analyze", "ru": "Загрузить и анализировать"},
+    "downloading": {"en": "Downloading market data…", "ru": "Загрузка рыночных данных…"},
+    "loaded_success": {
+        "en": "Loaded {tickers} tickers, {days} trading days.",
+        "ru": "Загружено {tickers} тикеров, {days} торговых дней.",
+    },
+    "load_failed": {
+        "en": "Failed to load data: {error}",
+        "ru": "Не удалось загрузить данные: {error}",
+    },
+    "tickers_partial_fail": {
+        "en": "Could not load: {failed}. Analysis continues with the remaining tickers.",
+        "ru": "Не удалось загрузить: {failed}. Анализ продолжается с оставшимися тикерами.",
+    },
+    "configure_info": {
+        "en": "Configure tickers and date range in the sidebar, then click **{button}**.",
+        "ru": "Настройте тикеры и диапазон дат на боковой панели, затем нажмите **{button}**.",
+    },
+    "getting_started_title": {"en": "Getting Started", "ru": "Начало работы"},
+    "getting_started_step1": {
+        "en": "Enter stock tickers (e.g. `AAPL, MSFT, GOOGL`)",
+        "ru": "Введите тикеры акций (например, `AAPL, MSFT, GOOGL`)",
+    },
+    "getting_started_step2": {
+        "en": "Select a date range",
+        "ru": "Выберите диапазон дат",
+    },
+    "getting_started_step3": {
+        "en": "Adjust the correlation threshold for the network graph",
+        "ru": "Настройте порог корреляции для сетевого графа",
+    },
+    "getting_started_step4": {
+        "en": "Choose a portfolio optimization strategy",
+        "ru": "Выберите стратегию оптимизации портфеля",
+    },
+    "getting_started_step5": {
+        "en": "Click **{button}**",
+        "ru": "Нажмите **{button}**",
+    },
+    "tab_overview": {"en": "Overview", "ru": "Обзор"},
+    "tab_correlation": {"en": "Correlation", "ru": "Корреляция"},
+    "tab_network": {"en": "Network Graph", "ru": "Сетевой граф"},
+    "tab_portfolio": {"en": "Portfolio Optimization", "ru": "Оптимизация портфеля"},
+    "price_history": {"en": "Price History", "ru": "История цен"},
+    "adjusted_close": {
+        "en": "Adjusted Close Prices",
+        "ru": "Скорректированные цены закрытия",
+    },
+    "price_label": {"en": "Price ($)", "ru": "Цена ($)"},
+    "ticker": {"en": "Ticker", "ru": "Тикер"},
+    "summary_statistics": {"en": "Summary Statistics", "ru": "Сводная статистика"},
+    "cumulative_returns": {"en": "Cumulative Returns", "ru": "Накопленная доходность"},
+    "cumulative_returns_pct": {
+        "en": "Cumulative Returns (%)",
+        "ru": "Накопленная доходность (%)",
+    },
+    "return_pct": {"en": "Return (%)", "ru": "Доходность (%)"},
+    "correlation_analysis": {"en": "Correlation Analysis", "ru": "Анализ корреляций"},
+    "strongest_correlations": {
+        "en": "**Strongest Correlations**",
+        "ru": "**Наиболее сильные корреляции**",
+    },
+    "full_correlation_matrix": {
+        "en": "**Full Correlation Matrix**",
+        "ru": "**Полная матрица корреляций**",
+    },
+    "dynamic_network": {
+        "en": "Dynamic Correlation Network",
+        "ru": "Динамическая сеть корреляций",
+    },
+    "nodes": {"en": "Nodes", "ru": "Узлы"},
+    "edges": {"en": "Edges", "ru": "Рёбра"},
+    "density": {"en": "Density", "ru": "Плотность"},
+    "avg_degree": {"en": "Avg Degree", "ru": "Средняя степень"},
+    "network_caption": {
+        "en": "Green edges = positive correlation · Red edges = negative correlation · "
+        "Edge width scales with |ρ|. Adjust the threshold in the sidebar to "
+        "add or remove connections dynamically.",
+        "ru": "Зелёные рёбра = положительная корреляция · Красные рёбра = отрицательная корреляция · "
+        "Ширина ребра зависит от |ρ|. Настройте порог на боковой панели, чтобы "
+        "динамически добавлять или удалять связи.",
+    },
+    "portfolio_optimization": {
+        "en": "Portfolio Optimization",
+        "ru": "Оптимизация портфеля",
+    },
+    "optimization_failed": {
+        "en": "Optimization failed: {error}",
+        "ru": "Оптимизация не удалась: {error}",
+    },
+    "optimization_hint": {
+        "en": "Try loading a longer date range, removing tickers with sparse "
+        "history, or using fewer symbols.",
+        "ru": "Попробуйте загрузить более длинный период, удалить тикеры с редкой "
+        "историей или использовать меньше символов.",
+    },
+    "expected_return": {"en": "Expected Return", "ru": "Ожидаемая доходность"},
+    "annual_volatility": {"en": "Annual Volatility", "ru": "Годовая волатильность"},
+    "sharpe_ratio": {"en": "Sharpe Ratio", "ru": "Коэффициент Sharpe"},
+    "frontier_unavailable": {
+        "en": "Efficient frontier unavailable: {error}",
+        "ru": "Эффективная граница недоступна: {error}",
+    },
+    "discrete_allocation": {
+        "en": "Discrete Allocation",
+        "ru": "Дискретное распределение",
+    },
+    "return_correlation_matrix": {
+        "en": "Return Correlation Matrix",
+        "ru": "Матрица корреляции доходности",
+    },
+    "correlation": {"en": "Correlation", "ru": "Корреляция"},
+    "ticker_a": {"en": "Ticker A", "ru": "Тикер A"},
+    "ticker_b": {"en": "Ticker B", "ru": "Тикер B"},
+    "no_edges_threshold": {
+        "en": "No edges above threshold ({threshold:.2f})",
+        "ru": "Нет рёбер выше порога ({threshold:.2f})",
+    },
+    "connections": {"en": "Connections", "ru": "Связи"},
+    "corr_short": {"en": "Corr", "ru": "Корр."},
+    "degree": {"en": "Degree", "ru": "Степень"},
+    "network_title": {
+        "en": "Correlation Network (|ρ| ≥ {threshold:.2f}) — {nodes} nodes, {edges} edges",
+        "ru": "Сеть корреляций (|ρ| ≥ {threshold:.2f}) — {nodes} узлов, {edges} рёбер",
+    },
+    "efficient_frontier": {"en": "Efficient Frontier", "ru": "Эффективная граница"},
+    "max_sharpe": {"en": "Max Sharpe", "ru": "Макс. Sharpe"},
+    "min_vol": {"en": "Min Vol", "ru": "Мин. вол."},
+    "min_volatility": {"en": "Min Volatility", "ru": "Мин. волатильность"},
+    "expected_annual_return": {
+        "en": "Expected Annual Return",
+        "ru": "Ожидаемая годовая доходность",
+    },
+    "optimal_weights": {
+        "en": "Optimal Portfolio Weights",
+        "ru": "Оптимальные веса портфеля",
+    },
+    "weight": {"en": "Weight", "ru": "Вес"},
+    "cash_leftover": {"en": "Cash (leftover)", "ru": "Остаток наличными"},
+    "shares": {"en": "Shares", "ru": "Кол-во"},
+    "price": {"en": "Price", "ru": "Цена"},
+    "value": {"en": "Value", "ru": "Стоимость"},
+    "weight_pct": {"en": "Weight %", "ru": "Доля %"},
+    "stat_start": {"en": "Start", "ru": "Начало"},
+    "stat_end": {"en": "End", "ru": "Конец"},
+    "stat_min": {"en": "Min", "ru": "Мин"},
+    "stat_max": {"en": "Max", "ru": "Макс"},
+    "stat_mean": {"en": "Mean", "ru": "Среднее"},
+    "stat_std_dev": {"en": "Std Dev", "ru": "Ст. откл."},
+    "stat_total_return": {"en": "Total Return %", "ru": "Общая доходность %"},
+}
+
+STRATEGY_LABEL_KEYS = {
+    "max_sharpe": "strategy_max_sharpe",
+    "min_volatility": "strategy_min_volatility",
+    "efficient_risk": "strategy_efficient_risk",
+}
+
+
+def init_language() -> None:
+    """Ensure a default language is stored in session state."""
+    if "language" not in st.session_state:
+        st.session_state["language"] = DEFAULT_LANG
+
+
+def get_lang() -> str:
+    """Return the active language code."""
+    return st.session_state.get("language", DEFAULT_LANG)
+
+
+def t(key: str, **kwargs: object) -> str:
+    """Translate a message key for the active language."""
+    messages = TRANSLATIONS.get(key, {})
+    lang = get_lang()
+    text = messages.get(lang) or messages.get(DEFAULT_LANG, key)
+    return text.format(**kwargs) if kwargs else text
+
+
+def strategy_label(strategy: str) -> str:
+    """Return the localized label for a portfolio strategy."""
+    return t(STRATEGY_LABEL_KEYS.get(strategy, strategy))
+
+FILE ishak-main/finance_graph_project/src/portfolio.py
+F"""Portfolio optimization using PyPortfolioOpt."""
+
+import numpy as np
+import pandas as pd
+import plotly.graph_objects as go
+from pypfopt import EfficientFrontier, expected_returns, risk_models
+from pypfopt.discrete_allocation import DiscreteAllocation, get_latest_prices
+from pypfopt.risk_models import CovarianceShrinkage
+
+from src.data_cleaning import DataValidationError, clean_prices, compute_returns, validate_covariance
+from src.i18n import t
+
+
+class PortfolioOptimizationError(Exception):
+    """Raised when portfolio optimization cannot be completed."""
+
+
+def _prepare_data(
+    prices: pd.DataFrame,
+    returns: pd.DataFrame,
+) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Clean prices and returns, ensuring they stay aligned."""
+    try:
+        clean_px = clean_prices(prices)
+        clean_ret = compute_returns(clean_px)
+        clean_px = clean_px.loc[clean_ret.index]
+        return clean_px, clean_ret
+    except DataValidationError as exc:
+        raise PortfolioOptimizationError(str(exc)) from exc
+
+
+def _build_mu_and_cov(prices: pd.DataFrame) -> tuple[pd.Series, pd.DataFrame]:
+    """Compute expected returns and a stable covariance matrix from prices."""
+    try:
+        mu = expected_returns.mean_historical_return(prices)
+    except Exception as exc:
+        raise PortfolioOptimizationError(
+            f"Failed to estimate expected returns: {exc}"
+        ) from exc
+
+    if mu.isna().any() or not np.isfinite(mu.values).all():
+        raise PortfolioOptimizationError(
+            "Expected returns contain NaN or Inf. Data may be too sparse or invalid."
+        )
+
+    try:
+        cov = CovarianceShrinkage(prices).ledoit_wolf()
+    except Exception:
+        cov = risk_models.sample_cov(prices.pct_change().dropna(), frequency=252)
+
+    cov = validate_covariance(cov)
+    return mu, cov
+
+
+def optimize_portfolio(
+    prices: pd.DataFrame,
+    returns: pd.DataFrame,
+    strategy: str,
+    risk_free_rate: float = 0.02,
+) -> tuple[pd.Series, dict]:
+    """
+    Run portfolio optimization.
+
+    Parameters
+    ----------
+    strategy : str
+        One of 'max_sharpe', 'min_volatility', 'efficient_risk'.
+
+    Returns
+    -------
+    weights : Series
+        Optimal portfolio weights.
+    metrics : dict
+        Performance metrics for the optimal portfolio.
+    """
+    clean_prices, _ = _prepare_data(prices, returns)
+    mu, S = _build_mu_and_cov(clean_prices)
+
+    try:
+        ef = EfficientFrontier(mu, S)
+
+        if strategy == "max_sharpe":
+            ef.max_sharpe(risk_free_rate=risk_free_rate)
+        elif strategy == "min_volatility":
+            ef.min_volatility()
+        elif strategy == "efficient_risk":
+            ef.efficient_risk(target_volatility=0.15)
+        else:
+            raise PortfolioOptimizationError(f"Unknown strategy: {strategy}")
+
+        cleaned = ef.clean_weights()
+        perf = ef.portfolio_performance(risk_free_rate=risk_free_rate, verbose=False)
+    except PortfolioOptimizationError:
+        raise
+    except Exception as exc:
+        raise PortfolioOptimizationError(
+            f"Optimization solver failed: {exc}"
+        ) from exc
+
+    metrics = {
+        "expected_annual_return": float(perf[0]),
+        "annual_volatility": float(perf[1]),
+        "sharpe_ratio": float(perf[2]),
+    }
+    return pd.Series(cleaned), metrics
+
+
+def efficient_frontier_figure(
+    prices: pd.DataFrame,
+    returns: pd.DataFrame,
+    risk_free_rate: float = 0.02,
+    n_points: int = 40,
+) -> go.Figure:
+    """Plot the efficient frontier with max-Sharpe and min-volatility markers."""
+    clean_prices, _ = _prepare_data(prices, returns)
+    mu, S = _build_mu_and_cov(clean_prices)
+
+    ef_max = EfficientFrontier(mu, S)
+    ef_min = EfficientFrontier(mu, S)
+
+    try:
+        ef_max.max_sharpe(risk_free_rate=risk_free_rate)
+        ef_min.min_volatility()
+        max_ret, max_vol, _ = ef_max.portfolio_performance(risk_free_rate=risk_free_rate)
+        min_ret, min_vol, _ = ef_min.portfolio_performance(risk_free_rate=risk_free_rate)
+    except Exception as exc:
+        raise PortfolioOptimizationError(
+            f"Could not compute frontier endpoints: {exc}"
+        ) from exc
+
+    if min_vol <= 0 or max_vol <= min_vol:
+        raise PortfolioOptimizationError(
+            "Invalid volatility range for efficient frontier plot."
+        )
+
+    target_vols = np.linspace(min_vol * 1.01, max_vol * 0.99, n_points)
+    frontier_rets: list[float] = []
+    frontier_vols: list[float] = []
+
+    for vol in target_vols:
+        try:
+            ef_tmp = EfficientFrontier(mu, S)
+            ef_tmp.efficient_risk(target_volatility=float(vol))
+            ret, vol_out, _ = ef_tmp.portfolio_performance(risk_free_rate=risk_free_rate)
+            frontier_rets.append(ret)
+            frontier_vols.append(vol_out)
+        except Exception:
+            continue
+
+    if not frontier_vols:
+        raise PortfolioOptimizationError(
+            "Could not compute any efficient frontier points."
+        )
+
+    fig = go.Figure()
+
+    fig.add_trace(
+        go.Scatter(
+            x=frontier_vols,
+            y=frontier_rets,
+            mode="lines",
+            name=t("efficient_frontier"),
+            line=dict(color="#2563eb", width=2),
+        )
+    )
+
+    fig.add_trace(
+        go.Scatter(
+            x=[max_vol],
+            y=[max_ret],
+            mode="markers+text",
+            name=t("max_sharpe"),
+            text=[t("max_sharpe")],
+            textposition="top center",
+            marker=dict(size=14, color="#16a34a", symbol="star"),
+        )
+    )
+
+    fig.add_trace(
+        go.Scatter(
+            x=[min_vol],
+            y=[min_ret],
+            mode="markers+text",
+            name=t("min_volatility"),
+            text=[t("min_vol")],
+            textposition="bottom center",
+            marker=dict(size=14, color="#dc2626", symbol="diamond"),
+        )
+    )
+
+    fig.update_layout(
+        title=t("efficient_frontier"),
+        xaxis_title=t("annual_volatility"),
+        yaxis_title=t("expected_annual_return"),
+        template="plotly_white",
+        height=500,
+        legend=dict(x=0.02, y=0.98),
+    )
+    return fig
+
+
+def weights_bar_chart(weights: pd.Series) -> go.Figure:
+    """Bar chart of portfolio weights."""
+    active = weights[weights > 0.001].sort_values(ascending=True)
+    fig = go.Figure(
+        go.Bar(
+            x=active.values,
+            y=active.index,
+            orientation="h",
+            marker_color="#2563eb",
+            text=[f"{w:.1%}" for w in active.values],
+            textposition="outside",
+        )
+    )
+    fig.update_layout(
+        title=t("optimal_weights"),
+        xaxis_title=t("weight"),
+        yaxis_title=t("ticker"),
+        height=max(300, 40 * len(active)),
+        template="plotly_white",
+    )
+    return fig
+
+
+def discrete_allocation(
+    weights: pd.Series,
+    prices: pd.DataFrame,
+    total_portfolio_value: float,
+) -> pd.DataFrame:
+    """Convert fractional weights to a discrete share allocation."""
+    latest = get_latest_prices(prices)
+    da = DiscreteAllocation(
+        weights.to_dict(),
+        latest,
+        total_portfolio_value=total_portfolio_value,
+    )
+    allocation, leftover = da.greedy_portfolio()
+    rows = [
+        {"Ticker": t, "Shares": s, "Price": latest[t], "Value": s * latest[t]}
+        for t, s in allocation.items()
+    ]
+    df = pd.DataFrame(rows)
+    if not df.empty:
+        df["Weight %"] = (df["Value"] / total_portfolio_value * 100).round(2)
+    df.loc[len(df)] = {
+        "Ticker": t("cash_leftover"),
+        "Shares": "-",
+        "Price": "-",
+        "Value": leftover,
+        "Weight %": round(leftover / total_portfolio_value * 100, 2),
+    }
+    return df.rename(
+        columns={
+            "Ticker": t("ticker"),
+            "Shares": t("shares"),
+            "Price": t("price"),
+            "Value": t("value"),
+            "Weight %": t("weight_pct"),
+        }
+    )

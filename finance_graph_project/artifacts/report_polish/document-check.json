@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "pages": 35,
+  "editable_images": 14,
+  "native_tables": 5,
+  "linked_toc_entries": 33,
+  "native_equations": 14,
+  "personal_and_admin_fields_unchanged": true,
+  "competency_table_xml_unchanged": true,
+  "preserved_package_parts": [
+    "word/styles.xml",
+    "word/numbering.xml",
+    "word/fontTable.xml",
+    "word/footer1.xml",
+    "word/theme/theme1.xml"
+  ],
+  "originals_unchanged": true,
+  "sample_text_removed": true,
+  "toc_page_numbers_verified": true,
+  "nearly_empty_pages": [],
+  "docx_sha256": "c1067cda39c67f5121678b981097cc7ef8edef22134aecf898694f3b477e82d4",
+  "pdf_sha256": "953752f45e5b6d35f6ffc5b8d3de61b1ac27b38e0be68ef551755566b16a96b9"
+}

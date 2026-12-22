@@ -1,0 +1,17 @@
+{
+  "tickers": [
+    "AAPL",
+    "MSFT"
+  ],
+  "start": "2024-01-01",
+  "end_exclusive": "2024-07-01",
+  "purpose": "Connectivity and loader verification only; not research evidence",
+  "status": "success",
+  "price_rows": 124,
+  "return_rows": 123,
+  "failed_tickers": [],
+  "retained": [
+    "AAPL",
+    "MSFT"
+  ]
+}

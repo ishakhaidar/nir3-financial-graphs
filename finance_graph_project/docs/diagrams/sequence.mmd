@@ -1,0 +1,22 @@
+sequenceDiagram
+    actor R as Исследователь
+    participant UI as research_ui
+    participant BT as backtest.walk_forward
+    participant Fit as graph_portfolio.fit_graph_portfolio
+    participant DG as dynamic_graph
+    participant S as LedoitWolf / SLSQP
+    R->>UI: Данные, W, H, λ, τ, издержки, lag
+    UI->>BT: walk_forward(returns, параметры)
+    loop Каждый метод и дата исполнения e
+        BT->>BT: train = returns[e-lag-W+1 : e-lag+1]
+        BT->>Fit: Только прошлое обучающее окно
+        Fit->>DG: rolling_graphs(train, window=W), node_table
+        DG-->>Fit: Граф и сообщества
+        Fit->>S: Оценка Cov; решение с одинаковыми ограничениями
+        S-->>Fit: Веса / явная ошибка
+        Fit-->>BT: GraphPortfolioResult
+        BT->>BT: Оборот от дрейфующих весов; издержки
+        BT->>BT: Возвраты e+1 ... min(e+H, T-1); дрейф весов
+    end
+    BT-->>UI: BacktestResult
+    UI-->>R: Кривые, показатели, CSV/ZIP

@@ -1,0 +1,123 @@
+- link "Skip to main content":
+  - /url: "#stMain"
+- region "Sidebar":
+  - paragraph: Язык
+  - combobox "Язык": Русский
+  - button "Open":
+  - heading "Настройки" [level=2]
+  - paragraph: Пресет рынка
+  - combobox "Пресет рынка": Рынок США
+  - button "Open":
+  - paragraph: .ME = Московская биржа · экспериментальная поддержка Yahoo Finance
+  - paragraph: Тикеры акций (через запятую)
+  - textbox "Тикеры акций (через запятую)":
+    - /placeholder: ""
+    - text: AAPL, MSFT, GOOGL, AMZN, META, NVDA, JPM, V, UNH, XOM
+  - paragraph: Дата начала
+  - group "Дата начала":
+    - spinbutton "year, Дата начала": "2023"
+    - generic: /
+    - spinbutton "month, Дата начала": "12"
+    - generic: /
+    - spinbutton "day, Дата начала": "14"
+  - textbox: 2023-12-14
+  - button "Choose date":
+  - paragraph: Дата окончания
+  - group "Дата окончания":
+    - spinbutton "year, Дата окончания": "2026"
+    - generic: /
+    - spinbutton "month, Дата окончания": "12"
+    - generic: /
+    - spinbutton "day, Дата окончания": "13"
+  - textbox: 2026-12-13
+  - button "Choose date":
+  - heading "Настройки графа" [level=3]
+  - paragraph: Порог корреляции (|ρ|)
+  - group "Порог корреляции (|ρ|)":
+    - slider "Порог корреляции (|ρ|) Порог корреляции (|ρ|)": "0.5"
+    - paragraph: "0.50"
+    - paragraph: "0.00"
+    - paragraph: "1.00"
+  - heading "Настройки портфеля" [level=3]
+  - paragraph: Стратегия оптимизации
+  - combobox "Стратегия оптимизации": Максимальный коэффициент Sharpe
+  - button "Open":
+  - paragraph: Безрисковая ставка (годовая)
+  - spinbutton "Безрисковая ставка (годовая)": "0.040"
+  - button "Decrement":
+  - button "Increment":
+  - paragraph: Стоимость портфеля ($)
+  - spinbutton "Стоимость портфеля ($)": "100000"
+  - button "Decrement":
+  - button "Increment":
+  - button "Загрузить и анализировать":
+    - paragraph: Загрузить и анализировать
+  - button "Загрузить демонстрационные данные":
+    - paragraph: Загрузить демонстрационные данные
+- banner:
+  - button "Deploy":
+    - generic: Deploy
+  - button "Main menu":
+- main:
+  - heading "📈 Анализатор финансовых графов" [level=1]:
+    - text: 📈 Анализатор финансовых графов
+    - link "Link to heading":
+      - /url: "#analizator-finansovykh-grafov"
+  - paragraph:
+    - text: Анализируйте корреляции акций в виде интерактивного графа сети и оптимизируйте портфели с помощью
+    - strong: PyPortfolioOpt
+    - text: .
+  - alert:
+    - paragraph: СИНТЕТИЧЕСКИЕ ДАННЫЕ — не рыночные данные и не результаты исследования.
+  - paragraph: 2025-01-02 — 2026-01-01 | DEMO_A, DEMO_B, DEMO_C, DEMO_D, DEMO_E
+  - tablist:
+    - tab "Обзор":
+      - paragraph: Обзор
+    - tab "Корреляция":
+      - paragraph: Корреляция
+    - tab "Сетевой граф":
+      - paragraph: Сетевой граф
+    - tab "Динамические графы":
+      - paragraph: Динамические графы
+    - tab "Сравнение портфелей":
+      - paragraph: Сравнение портфелей
+    - tab "Оптимизация портфеля" [selected]:
+      - paragraph: Оптимизация портфеля
+  - tabpanel "Оптимизация портфеля":
+    - heading "Оптимизация портфеля" [level=3]:
+      - text: Оптимизация портфеля
+      - link "Link to heading":
+        - /url: "#optimizatsiya-portfelya"
+    - paragraph: Ожидаемая доходность
+    - paragraph: 21.38%
+    - paragraph: Годовая волатильность
+    - paragraph: 2.64%
+    - paragraph: Коэффициент Sharpe
+    - paragraph: "6.576"
+    - toolbar:
+      - button "Download plot as a PNG":
+      - button "Zoom":
+      - button "Pan":
+      - button "Zoom in":
+      - button "Zoom out":
+      - button "Autoscale":
+      - button "Reset axes":
+      - button "Fullscreen":
+    - toolbar:
+      - button "Download plot as a PNG":
+      - button "Zoom":
+      - button "Pan":
+      - button "Zoom in":
+      - button "Zoom out":
+      - button "Autoscale":
+      - button "Reset axes":
+      - button "Fullscreen":
+    - heading "Дискретное распределение" [level=3]:
+      - text: Дискретное распределение
+      - link "Link to heading":
+        - /url: "#diskretnoe-raspredelenie"
+    - button "Show/hide columns":
+    - button "Download as CSV":
+    - button "Search":
+    - button "Fullscreen":
+  - button "Scroll tabs right":

@@ -1,0 +1,176 @@
+- link "Skip to main content":
+  - /url: "#stMain"
+- region "Sidebar":
+  - paragraph: Язык
+  - combobox "Язык": Русский
+  - button "Open":
+  - heading "Настройки" [level=2]
+  - paragraph: Пресет рынка
+  - combobox "Пресет рынка": Рынок США
+  - button "Open":
+  - paragraph: .ME = Московская биржа · экспериментальная поддержка Yahoo Finance
+  - paragraph: Тикеры акций (через запятую)
+  - textbox "Тикеры акций (через запятую)":
+    - /placeholder: ""
+    - text: AAPL, MSFT, GOOGL, AMZN, META, NVDA, JPM, V, UNH, XOM
+  - paragraph: Дата начала
+  - group "Дата начала":
+    - spinbutton "year, Дата начала": "2023"
+    - generic: /
+    - spinbutton "month, Дата начала": "12"
+    - generic: /
+    - spinbutton "day, Дата начала": "14"
+  - textbox: 2023-12-14
+  - button "Choose date":
+  - paragraph: Дата окончания
+  - group "Дата окончания":
+    - spinbutton "year, Дата окончания": "2026"
+    - generic: /
+    - spinbutton "month, Дата окончания": "12"
+    - generic: /
+    - spinbutton "day, Дата окончания": "13"
+  - textbox: 2026-12-13
+  - button "Choose date":
+  - heading "Настройки графа" [level=3]
+  - paragraph: Порог корреляции (|ρ|)
+  - group "Порог корреляции (|ρ|)":
+    - slider "Порог корреляции (|ρ|) Порог корреляции (|ρ|)": "0.5"
+    - paragraph: "0.50"
+    - paragraph: "0.00"
+    - paragraph: "1.00"
+  - heading "Настройки портфеля" [level=3]
+  - paragraph: Стратегия оптимизации
+  - combobox "Стратегия оптимизации": Максимальный коэффициент Sharpe
+  - button "Open":
+  - paragraph: Безрисковая ставка (годовая)
+  - spinbutton "Безрисковая ставка (годовая)": "0.040"
+  - button "Decrement":
+  - button "Increment":
+  - paragraph: Стоимость портфеля ($)
+  - spinbutton "Стоимость портфеля ($)": "100000"
+  - button "Decrement":
+  - button "Increment":
+  - button "Загрузить и анализировать":
+    - paragraph: Загрузить и анализировать
+  - button "Загрузить демонстрационные данные":
+    - paragraph: Загрузить демонстрационные данные
+- banner:
+  - button "Deploy":
+    - generic: Deploy
+  - button "Main menu":
+- main:
+  - heading "📈 Анализатор финансовых графов" [level=1]:
+    - text: 📈 Анализатор финансовых графов
+    - link "Link to heading":
+      - /url: "#analizator-finansovykh-grafov"
+  - paragraph:
+    - text: Анализируйте корреляции акций в виде интерактивного графа сети и оптимизируйте портфели с помощью
+    - strong: PyPortfolioOpt
+    - text: .
+  - alert:
+    - paragraph: СИНТЕТИЧЕСКИЕ ДАННЫЕ — не рыночные данные и не результаты исследования.
+  - paragraph: 2025-01-02 — 2026-01-01 | DEMO_A, DEMO_B, DEMO_C, DEMO_D, DEMO_E
+  - tablist:
+    - tab "Обзор":
+      - paragraph: Обзор
+    - tab "Корреляция":
+      - paragraph: Корреляция
+    - tab "Сетевой граф":
+      - paragraph: Сетевой граф
+    - tab "Динамические графы" [selected]:
+      - paragraph: Динамические графы
+    - tab "Сравнение портфелей":
+      - paragraph: Сравнение портфелей
+    - tab "Оптимизация портфеля":
+      - paragraph: Оптимизация портфеля
+  - tabpanel "Динамические графы":
+    - heading "Динамические графы во времени" [level=3]:
+      - text: Динамические графы во времени
+      - link "Link to heading":
+        - /url: "#dinamicheskie-grafy-vo-vremeni"
+    - paragraph: "Корреляции Пирсона дневных доходностей в скользящих окнах. Рёбра: |ρ| ≥ порога; зелёные — положительные, красные — отрицательные."
+    - paragraph: Размер окна (наблюдений)
+    - spinbutton "Размер окна (наблюдений)": "60"
+    - button "Decrement":
+    - button "Increment":
+    - paragraph: Шаг окна (наблюдений)
+    - spinbutton "Шаг окна (наблюдений)": "5"
+    - button "Decrement":
+    - button "Increment":
+    - paragraph: Дата окончания окна
+    - group "Дата окончания окна":
+      - slider "Дата окончания окна Дата окончания окна" [active]: "0"
+      - paragraph: 2025-03-27
+      - paragraph: 2025-03-27
+      - paragraph: 2026-01-01
+    - paragraph:
+      - strong: "Период окна:"
+      - text: "2025-01-03 — 2025-03-27 · Наблюдений: 60"
+    - paragraph: Рёбра
+    - paragraph: "3"
+    - paragraph: Плотность
+    - paragraph: "0.300"
+    - paragraph: Компоненты
+    - paragraph: "3"
+    - paragraph: Средняя степень
+    - paragraph: "1.20"
+    - toolbar:
+      - button "Download plot as a PNG":
+      - button "Zoom":
+      - button "Pan":
+      - button "Zoom in":
+      - button "Zoom out":
+      - button "Autoscale":
+      - button "Reset axes":
+      - button "Fullscreen":
+    - paragraph: Позиции узлов фиксированы для сравнения окон. Неопределённые корреляции исключаются; сообщества выделяются по модулю корреляции.
+    - heading "Динамика характеристик сети" [level=3]:
+      - text: Динамика характеристик сети
+      - link "Link to heading":
+        - /url: "#dinamika-kharakteristik-seti"
+    - toolbar:
+      - button "Download plot as a PNG":
+      - button "Zoom":
+      - button "Pan":
+      - button "Zoom in":
+      - button "Zoom out":
+      - button "Autoscale":
+      - button "Reset axes":
+      - button "Fullscreen":
+    - toolbar:
+      - button "Download plot as a PNG":
+      - button "Zoom":
+      - button "Pan":
+      - button "Zoom in":
+      - button "Zoom out":
+      - button "Autoscale":
+      - button "Reset axes":
+      - button "Fullscreen":
+    - heading "Изменения относительно предыдущего окна" [level=3]:
+      - text: Изменения относительно предыдущего окна
+      - link "Link to heading":
+        - /url: "#izmeneniya-otnositelno-predyduschego-okna"
+    - paragraph: "Первое окно: сравнение отсутствует."
+    - heading "Характеристики узлов" [level=3]:
+      - text: Характеристики узлов
+      - link "Link to heading":
+        - /url: "#kharakteristiki-uzlov"
+    - button "Show/hide columns":
+    - button "Download as CSV":
+    - button "Search":
+    - button "Fullscreen":
+    - paragraph: Номера сообществ относятся только к выбранному окну и не отслеживают идентичность групп во времени.
+    - heading "Рёбра текущего окна" [level=3]:
+      - text: Рёбра текущего окна
+      - link "Link to heading":
+        - /url: "#ryobra-tekuschego-okna"
+    - button "Show/hide columns":
+    - button "Download as CSV":
+    - button "Search":
+    - button "Fullscreen":
+    - button "Скачать показатели окон (CSV)":
+      - paragraph: Скачать показатели окон (CSV)
+    - button "Скачать узлы окна (CSV)":
+      - paragraph: Скачать узлы окна (CSV)
+    - button "Скачать рёбра окна (CSV)":
+      - paragraph: Скачать рёбра окна (CSV)

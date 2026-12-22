@@ -1,0 +1,826 @@
+{
+  "snapshot_date": "2026-12-22",
+  "report_source_sha256": "fec7e24b6a054c7aa87f2977983ec88e1037a6124d327c08a43d3f53bf9e06c4",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 99,
+      "sha256": "8919c9e2a35f638006fc2834f153c74f0aa57d309c209cef2413f8122fb5fe6f"
+    },
+    {
+      "path": "finance_graph_project/.gitignore",
+      "bytes": 78,
+      "sha256": "c94aadadf117c4efebf0ce406616421db82c37b929a7c0249fee86e2dd2982ff"
+    },
+    {
+      "path": "finance_graph_project/AGENTS.md",
+      "bytes": 3558,
+      "sha256": "0ecf66c41d94d4c2c34300f8a1115bb6834e31d9c3c60e9785107fe67640c1f0"
+    },
+    {
+      "path": "finance_graph_project/app.py",
+      "bytes": 13068,
+      "sha256": "c2b9b689872e6155c7a66d4eeb421481029f42266ddd59e3850797c1dbb8fae7"
+    },
+    {
+      "path": "finance_graph_project/artifacts/demo/config.json",
+      "bytes": 687,
+      "sha256": "aedf096f8b2d829d930045e78f3d59fb7c4c0e3b276744465f906fa2f80ce387"
+    },
+    {
+      "path": "finance_graph_project/artifacts/demo/daily.csv",
+      "bytes": 53958,
+      "sha256": "23345b2cd8b2fd7ada7dbd9993d1e53fa1bfb062d9777c99eb4958f50185c580"
+    },
+    {
+      "path": "finance_graph_project/artifacts/demo/metrics.csv",
+      "bytes": 654,
+      "sha256": "48efaddc3279cc546d60ea0f5607bb4e6ba3546a8a90a8a3533e4bdae58ed499"
+    },
+    {
+      "path": "finance_graph_project/artifacts/demo/rebalances.csv",
+      "bytes": 4807,
+      "sha256": "dba2ae57f98e9f54af22a73ba61c1dceefb857b46ce42c5ec81781740685e863"
+    },
+    {
+      "path": "finance_graph_project/artifacts/demo/returns.csv",
+      "bytes": 31342,
+      "sha256": "bb3ea2afbbfdf622711dcf8624e74522e682ea34d82c361dadfee0e75e140363"
+    },
+    {
+      "path": "finance_graph_project/artifacts/demo/weights.csv",
+      "bytes": 3255,
+      "sha256": "0090e9c095f51b60adb0e4f352327b8f464165ccbb799ed84de986e7d16bd6d9"
+    },
+    {
+      "path": "finance_graph_project/artifacts/dependency-check.txt",
+      "bytes": 31,
+      "sha256": "672aec65a45bed50e70229c70934a7eebf0462595c459b83023027645d57cccf"
+    },
+    {
+      "path": "finance_graph_project/artifacts/format_restore/before/NIR3_Report_Updated_RU.docx",
+      "bytes": 1259592,
+      "sha256": "c1067cda39c67f5121678b981097cc7ef8edef22134aecf898694f3b477e82d4"
+    },
+    {
+      "path": "finance_graph_project/artifacts/format_restore/document-check.json",
+      "bytes": 710,
+      "sha256": "3a10c7de5b194e2b75598aeb7a3a10dd7b6cf579e23177a9e76091e79fea5176"
+    },
+    {
+      "path": "finance_graph_project/artifacts/format_restore/fidelity-check.json",
+      "bytes": 1143,
+      "sha256": "a824cdda2defc51c9f722a5e34ed2556bd601e0e58d40309b556b95eafd7dfec"
+    },
+    {
+      "path": "finance_graph_project/artifacts/format_restore/old-pdf-inspection.json",
+      "bytes": 17531,
+      "sha256": "f9f16d948aa9d8810b2090091ea342b24a56f2bf8a5fc8a20a0d35d3812b0fbd"
+    },
+    {
+      "path": "finance_graph_project/artifacts/format_restore/visual-check.json",
+      "bytes": 5336,
+      "sha256": "2e77e41df2597573e33780449b8849db0ba2a9a397f4150f2d4d88505be84bac"
+    },
+    {
+      "path": "finance_graph_project/artifacts/market_probe/prices.csv",
+      "bytes": 6037,
+      "sha256": "f11ff69cf7fbc080686fa45d049c6741b7ed57a243da967e09fb0543c6273f31"
+    },
+    {
+      "path": "finance_graph_project/artifacts/market_probe/returns.csv",
+      "bytes": 6778,
+      "sha256": "7c08fa840fecfca733b6d501578f17e690aecddead3084a6167fbd9295ec6d0f"
+    },
+    {
+      "path": "finance_graph_project/artifacts/market_probe/status.json",
+      "bytes": 334,
+      "sha256": "86e32678d8b272324141b591c5a235f5c749ec30bdfcd8f64e21d2e5652c9c06"
+    },
+    {
+      "path": "finance_graph_project/artifacts/market_probe/traceback.txt",
+      "bytes": 600,
+      "sha256": "a58c37a2f8f2a88defb20eab12f6828f6c58ba1ff3093f5c90e03ac30c8a502e"
+    },
+    {
+      "path": "finance_graph_project/artifacts/report_polish/baseline.json",
+      "bytes": 188,
+      "sha256": "4032ebc9e5633ebc81abf4c1f0b9fc7c08bd829c406a9587f4e429c56be48232"
+    },
+    {
+      "path": "finance_graph_project/artifacts/report_polish/baseline_content.md",
+      "bytes": 62905,
+      "sha256": "e7eb70b4dc561451adb64e806d1d92fe96bca4c648cba2489aa70ce904c1cb5e"
+    },
+    {
+      "path": "finance_graph_project/artifacts/report_polish/baseline_NIR3_Report_Updated_RU.docx",
+      "bytes": 755175,
+      "sha256": "16b5e2dcdd84db05a621b6c65ee56c8dbe57cb4814c7574acfef0a796a51e4df"
+    },
+    {
+      "path": "finance_graph_project/artifacts/report_polish/document-check.json",
+      "bytes": 710,
+      "sha256": "16bed36e12943bd89fecb62077cda039ac1d914a67ebaa95ac136ece6048eef1"
+    },
+    {
+      "path": "finance_graph_project/artifacts/report_polish/temporal-evidence.json",
+      "bytes": 13080,
+      "sha256": "89b95994354701f536cbcab51b58bc75f3a7d0658b0d7f0c904c60529823c4ff"
+    },
+    {
+      "path": "finance_graph_project/artifacts/report_polish/test-results.xml",
+      "bytes": 7344,
+      "sha256": "be56f7f7dfeb83ecf878209dacb3c4762dc682cd816664a0f24ae2101084cce8"
+    },
+    {
+      "path": "finance_graph_project/artifacts/report_polish/visual-check.json",
+      "bytes": 1323,
+      "sha256": "b108f29e5929196b4b3feacd87f02f7c0bb8bd1b646daf49f10853bdae5b06c3"
+    },
+    {
+      "path": "finance_graph_project/artifacts/report_revision/document-check.json",
+      "bytes": 619,
+      "sha256": "4425b7c3d1e16a03462a5edc75e73fe81f8f95d2069af44ac2015367160510d7"
+    },
+    {
+      "path": "finance_graph_project/artifacts/report_revision/heading_keys.json",
+      "bytes": 6736,
+      "sha256": "26fb257fde6af1e08e53f557e385a0ec4bbc260ad6d4c50e70ac3af4c6e3062b"
+    },
+    {
+      "path": "finance_graph_project/artifacts/report_revision/page_map.json",
+      "bytes": 2573,
+      "sha256": "71f6fca96bbffc89e0674cc1023c60f4deaa60843618ddbd39942ce0fd59c641"
+    },
+    {
+      "path": "finance_graph_project/artifacts/report_revision/visual-check.json",
+      "bytes": 626,
+      "sha256": "57df7e62215c39b8ab465e43495060a23a0bf83adb32528d4c33540e19139510"
+    },
+    {
+      "path": "finance_graph_project/artifacts/source-integrity.json",
+      "bytes": 1873,
+      "sha256": "2eed16acaeaba2b174fec69a59d0346c42e6814517df2e32d7217ff2a7a15b44"
+    },
+    {
+      "path": "finance_graph_project/artifacts/test-output.txt",
+      "bytes": 102,
+      "sha256": "bf6304f87c97d2894e2349d5770fc6ed0dfca4fd55e9cfd88f2df0956c0f2090"
+    },
+    {
+      "path": "finance_graph_project/artifacts/test-results.xml",
+      "bytes": 7344,
+      "sha256": "55c11efb5b9bb757ceaf8b9db18a04a2028d1d7afb3d89b277a0901d0911ec3a"
+    },
+    {
+      "path": "finance_graph_project/artifacts/title_revision/before/NIR3_Report_Updated_RU_Approved_Format.docx",
+      "bytes": 1260745,
+      "sha256": "b9b55862aacc5a1251a8202693dcff069b9d25f3a8d88ff72835f138b07f91d4"
+    },
+    {
+      "path": "finance_graph_project/artifacts/title_revision/document-check.json",
+      "bytes": 1093,
+      "sha256": "cb1db48a73221511ba563fe33dca877d4651e064477f86f101815bd8e9052cea"
+    },
+    {
+      "path": "finance_graph_project/artifacts/title_revision/fidelity-check.json",
+      "bytes": 893,
+      "sha256": "2ed807f7cd7a178a37fc0e230273a464840d7fdc17a70de17f692b3732946cbe"
+    },
+    {
+      "path": "finance_graph_project/artifacts/title_revision/format-check.json",
+      "bytes": 1181,
+      "sha256": "efe52944280840c261065ac7a8aa580051a50b3877ad1e5eb1e1fa73ba800ad1"
+    },
+    {
+      "path": "finance_graph_project/artifacts/title_revision/visual-check.json",
+      "bytes": 6379,
+      "sha256": "b4a8d37e8d9883d96907228a1a6d13b2121999c7bd0a02352fab976c17cb4daf"
+    },
+    {
+      "path": "finance_graph_project/assets/screenshots/backtest_ru.jpg",
+      "bytes": 50292,
+      "sha256": "9e899acf73153deb0cf7d4d33bbab9c6a345bdd1643606a226febec823f71a55"
+    },
+    {
+      "path": "finance_graph_project/assets/screenshots/comparison_en.jpg",
+      "bytes": 53583,
+      "sha256": "ac3856c0eee5dc5571e05708ef159b3a2ba41060d71aedc793f7a724ab061ddf"
+    },
+    {
+      "path": "finance_graph_project/assets/screenshots/comparison_ru.jpg",
+      "bytes": 53041,
+      "sha256": "7a77031f6c5ec6a392a95f9eebad85783179e58ced0edfae425780ecce705946"
+    },
+    {
+      "path": "finance_graph_project/assets/screenshots/dynamic_ru.jpg",
+      "bytes": 50598,
+      "sha256": "a3a562b343e5e9e632dbdee562502e731de8562909015d7a9c6c5a146fb27e1a"
+    },
+    {
+      "path": "finance_graph_project/assets/screenshots/light_ru/backtest.jpg",
+      "bytes": 61012,
+      "sha256": "377de3627fcfc3b13bd14ee5b26c69d0057aa6aa29e4cc0c311ed3b8a47f7a89"
+    },
+    {
+      "path": "finance_graph_project/assets/screenshots/light_ru/backtest_ax.txt",
+      "bytes": 1614,
+      "sha256": "d9bde5dbee5f0c58e2d361505a58a224c5f8ac3a57d4bad5479ec4570ef9dc79"
+    },
+    {
+      "path": "finance_graph_project/assets/screenshots/light_ru/correlation.jpg",
+      "bytes": 47264,
+      "sha256": "c023f00a5b3ed73189f1ba35b81d23b5493c5b3e3d9e7fa663da34ae999d892b"
+    },
+    {
+      "path": "finance_graph_project/assets/screenshots/light_ru/density.jpg",
+      "bytes": 18550,
+      "sha256": "42c8aa996b8e86235a5e8409108624d268b801b6c387371368016f28f6f4c516"
+    },
+    {
+      "path": "finance_graph_project/assets/screenshots/light_ru/dynamic_2025_03_27.jpg",
+      "bytes": 16012,
+      "sha256": "9599970828dd1190eea5bf4749b7b0f090b48a0fcf4bd04e41e6d3e1af9011d0"
+    },
+    {
+      "path": "finance_graph_project/assets/screenshots/light_ru/dynamic_2026_01_01.jpg",
+      "bytes": 15303,
+      "sha256": "eb8a67fac5f8cb78997dfb70a7ac285c537fda853c864f02539fc52f0f08ffe8"
+    },
+    {
+      "path": "finance_graph_project/assets/screenshots/light_ru/dynamic_early_dom.txt",
+      "bytes": 8260,
+      "sha256": "6e0b3aca062f7ec09c720a6481922253cfe96eae3380032b44b391b8b58388c5"
+    },
+    {
+      "path": "finance_graph_project/assets/screenshots/light_ru/dynamic_late_dom.txt",
+      "bytes": 8436,
+      "sha256": "d98568a651e52ed891b3d80a1b697b566accbe0e868607524f9b2a2eeac80a86"
+    },
+    {
+      "path": "finance_graph_project/assets/screenshots/light_ru/main.jpg",
+      "bytes": 73730,
+      "sha256": "42a0b16f739e78fc7f2b25a41973619821777e2a1c36dd00ac390e7c7bd93fee"
+    },
+    {
+      "path": "finance_graph_project/assets/screenshots/light_ru/manifest.json",
+      "bytes": 3040,
+      "sha256": "dee2fd6bd3ab8a81e505e4d2c1b9f913c9866bb78f70fad6fc0c00b939a8c172"
+    },
+    {
+      "path": "finance_graph_project/assets/screenshots/light_ru/metrics.jpg",
+      "bytes": 27385,
+      "sha256": "53ac62b95d11fd109660066c47ef7695248f19548a11e9f4d45ef89ebbe343ec"
+    },
+    {
+      "path": "finance_graph_project/assets/screenshots/light_ru/optimization.jpg",
+      "bytes": 73699,
+      "sha256": "d02e3d653d96c67dbb70364a519f9c846d09d74a7d5610fe7deed41a3f9bbbff"
+    },
+    {
+      "path": "finance_graph_project/assets/screenshots/light_ru/optimization_dom.txt",
+      "bytes": 5259,
+      "sha256": "b0cdaec6d2c16b822aede8a5ec0a07bdb62cb08c4faf83c1d3c49d2c3d7608f4"
+    },
+    {
+      "path": "finance_graph_project/assets/screenshots/light_ru/raw/backtest.jpg",
+      "bytes": 67183,
+      "sha256": "f1ab44b70330773165a9e9d0ac09598366d1ddecd914c351e91f404f90032298"
+    },
+    {
+      "path": "finance_graph_project/assets/screenshots/light_ru/raw/optimization.jpg",
+      "bytes": 59789,
+      "sha256": "1b6bbfd16eb9f94c30463bb483ff7d45b44fdf61e61f7d1d55057a58a3c68392"
+    },
+    {
+      "path": "finance_graph_project/assets/screenshots/light_ru/raw/weights.jpg",
+      "bytes": 65127,
+      "sha256": "38b4d81f116ac5a0aa88719230ebe2386cb6b75d6a03b26b261fbc7bfcdeffd4"
+    },
+    {
+      "path": "finance_graph_project/assets/screenshots/light_ru/weights.jpg",
+      "bytes": 86106,
+      "sha256": "56346b0c2fc52755a25aace45f5dc1744af0254191925f7b9c3a257038c27c67"
+    },
+    {
+      "path": "finance_graph_project/CODEX_TASK.txt",
+      "bytes": 2634,
+      "sha256": "9fe07a571f56f608e97ce3905103ccc5a406c8d35909e88f30f8cda296746bdf"
+    },
+    {
+      "path": "finance_graph_project/docs/ARCHITECTURE.md",
+      "bytes": 9900,
+      "sha256": "35d8cf99f15ac2892838078e4bd4a0bbc24021bf1c567742daf779b88d5aed38"
+    },
+    {
+      "path": "finance_graph_project/docs/diagrams/activity.mmd",
+      "bytes": 989,
+      "sha256": "52d88048ec0444dfe92d43ee80cb0056f4fc39f97eac0cf7473c94f2b766e494"
+    },
+    {
+      "path": "finance_graph_project/docs/diagrams/activity.pdf",
+      "bytes": 18976,
+      "sha256": "1cbe399a0ffe900f77789705e4056e64ff55d333499db8076200509cc7859bae"
+    },
+    {
+      "path": "finance_graph_project/docs/diagrams/activity.png",
+      "bytes": 158783,
+      "sha256": "fde103b8dedb7af33b2e13650b5efb763ae9b82a57ded3e68e0987b5fe09e603"
+    },
+    {
+      "path": "finance_graph_project/docs/diagrams/activity.svg",
+      "bytes": 15514,
+      "sha256": "c003c60035dcd9c372dff9776dec7415d75383d33749170216a347a950cda046"
+    },
+    {
+      "path": "finance_graph_project/docs/diagrams/architecture.mmd",
+      "bytes": 1131,
+      "sha256": "4248e23fae75ef479e43a1945ce9fc3d619986e0fa036e330fa582606c5800a8"
+    },
+    {
+      "path": "finance_graph_project/docs/diagrams/architecture.pdf",
+      "bytes": 27916,
+      "sha256": "63bcde471ad92eb8376d6af2baf28caa30539a7693456bc88898b704ff5e7e45"
+    },
+    {
+      "path": "finance_graph_project/docs/diagrams/architecture.png",
+      "bytes": 189982,
+      "sha256": "340440bddebcee21a8628e09b3caddafa94d16df1c154c2cd95367954fde1cca"
+    },
+    {
+      "path": "finance_graph_project/docs/diagrams/architecture.svg",
+      "bytes": 12652,
+      "sha256": "4871267c52cf064aa1dc3ebb1d23770d553dc43a8de4583977ddfb717d80f8bf"
+    },
+    {
+      "path": "finance_graph_project/docs/diagrams/classes.mmd",
+      "bytes": 856,
+      "sha256": "81c5bdc53e758dc19f68551bb8e27bafb56915c26533eca1237a40ee5d786980"
+    },
+    {
+      "path": "finance_graph_project/docs/diagrams/classes.pdf",
+      "bytes": 23370,
+      "sha256": "0c71eddbdf8f9bf9a9b3872f2f3b7b712c1aea38f85183f502851ad71b4d2a20"
+    },
+    {
+      "path": "finance_graph_project/docs/diagrams/classes.png",
+      "bytes": 185789,
+      "sha256": "49a5a2aa1bd2b191a460d5e67290562750bf09e2c8f83716f729b08fc957f4f6"
+    },
+    {
+      "path": "finance_graph_project/docs/diagrams/classes.svg",
+      "bytes": 8161,
+      "sha256": "3f4ed2219eb799bfa952fa5c26b525d8a18f792f346cdd88bf3afcbcbaf149ae"
+    },
+    {
+      "path": "finance_graph_project/docs/diagrams/sequence.mmd",
+      "bytes": 1174,
+      "sha256": "3c350e9807e1f20367496e029a75810299649d50b40974f3b05ac55995cf3834"
+    },
+    {
+      "path": "finance_graph_project/docs/diagrams/sequence.pdf",
+      "bytes": 25934,
+      "sha256": "dfd4b6f637af6cb66a4066924300426117ad5970168902ecac1052e0e830e049"
+    },
+    {
+      "path": "finance_graph_project/docs/diagrams/sequence.png",
+      "bytes": 133650,
+      "sha256": "ba7afb1b04842168f4820267107c7d822f17e9149a35538462d3e2fb6caee7ab"
+    },
+    {
+      "path": "finance_graph_project/docs/diagrams/sequence.svg",
+      "bytes": 11207,
+      "sha256": "c930e3ff6bb24a3d3b204b2b207404b65096d05c3de2168883035a37beb77161"
+    },
+    {
+      "path": "finance_graph_project/docs/diagrams/use_cases.pdf",
+      "bytes": 16412,
+      "sha256": "8b20837a970cde020ab3af8da80793ddaa1a38b09017d66fec90fce57977df1f"
+    },
+    {
+      "path": "finance_graph_project/docs/diagrams/use_cases.png",
+      "bytes": 264876,
+      "sha256": "502c85ad845bf132172a3efad5794ce846c19823d3532bf3f2933c307cdc0520"
+    },
+    {
+      "path": "finance_graph_project/docs/diagrams/use_cases.puml",
+      "bytes": 666,
+      "sha256": "251462180872e0ae8e7229061ca1de4110068a179d33be609930ca308bf0d6e6"
+    },
+    {
+      "path": "finance_graph_project/docs/diagrams/use_cases.svg",
+      "bytes": 12432,
+      "sha256": "e95fa1ee129b76407922ec47a175a151f87ded1acdfaec99636230ca0b8f4c55"
+    },
+    {
+      "path": "finance_graph_project/docs/EXPERIMENT_PROTOCOL_RU.md",
+      "bytes": 21434,
+      "sha256": "5d4eddedd13985ba961186f27beac513c13c97ae6e259dd6a89ad559dd00881a"
+    },
+    {
+      "path": "finance_graph_project/docs/NIR3_REPORT_RU.md",
+      "bytes": 65673,
+      "sha256": "62c0f28b8686393180249c9e64cacf679b545699f7a57900a3429f376ba5e410"
+    },
+    {
+      "path": "finance_graph_project/docs/reference_extracts/2_Регламент НИР магистров 27 года выпуска.txt",
+      "bytes": 10297,
+      "sha256": "d6150dc1b8c19d8315eeae709af8a0b063dd65aafab1842ae1500918c6a3a9c0"
+    },
+    {
+      "path": "finance_graph_project/docs/reference_extracts/3_Содержание отчетов по НИР магистров 2027 года выпуска.txt",
+      "bytes": 4991,
+      "sha256": "7b99902e3caa671271d4b355a2cda7db6cb5adc756917983a3465f7ccf7840cc"
+    },
+    {
+      "path": "finance_graph_project/docs/reference_extracts/4_Ш_1_1_24 Отчет по НИРМ 1 курс 1 семестр 2025.txt",
+      "bytes": 12840,
+      "sha256": "b36231f99a74e2ae5949008c2ffae8f581a0822e1ecb96fc73ec95bb993d9789"
+    },
+    {
+      "path": "finance_graph_project/docs/reference_extracts/5_Ш_1_2_26 Отчет по НИРМ 1 курс 2 семестр 2026.txt",
+      "bytes": 14618,
+      "sha256": "860d3db3ce5a7246ecee1daef050c7689951ea444200f452b966ceba58680480"
+    },
+    {
+      "path": "finance_graph_project/docs/reference_extracts/ishak-main.txt",
+      "bytes": 55439,
+      "sha256": "01be082390288c6abe5e3da1c4b5029b28420e6b7787e9aab48ba8fd33e8dce1"
+    },
+    {
+      "path": "finance_graph_project/docs/reference_extracts/NIR-2.txt",
+      "bytes": 48962,
+      "sha256": "35cd5151d81f759fbe368ce13056f27349fbb2e336cdc0e3139dadc9ebde0107"
+    },
+    {
+      "path": "finance_graph_project/docs/reference_extracts/shablon.txt",
+      "bytes": 8536,
+      "sha256": "9b498bb75f95c081c60e6cbdf3404a35dc9f6d230b8512b6559ef5d191119c95"
+    },
+    {
+      "path": "finance_graph_project/docs/reference_extracts/ShABLON_zayavlenia_na_temu_VKR_magistra_2027gv.txt",
+      "bytes": 8328,
+      "sha256": "9926d28ea492c5f55a3bd111b206c9eceb6e80caa02466e78e16518b497b9df7"
+    },
+    {
+      "path": "finance_graph_project/docs/REFERENCE_REVIEW_RU.md",
+      "bytes": 7229,
+      "sha256": "1fd447fad04736c79cacd765ffaef725096d0fce26960f08a4f486b298d8df1e"
+    },
+    {
+      "path": "finance_graph_project/docs/report_revision/artifact.md",
+      "bytes": 17212,
+      "sha256": "ab7513d7ddb395be508cabe93252158508add1d23c2e5be0920f9e92749eabc1"
+    },
+    {
+      "path": "finance_graph_project/docs/report_revision/CHANGES_RU.md",
+      "bytes": 12366,
+      "sha256": "f7562430357c4348be122fb572df8350b5d2a90011e336b521df67d464566fe4"
+    },
+    {
+      "path": "finance_graph_project/docs/report_revision/content.md",
+      "bytes": 65715,
+      "sha256": "88931b5c5b0c765aa2fad9ab941e5cc3dce0d6bf6cf621f4807c308b4bfd9c0b"
+    },
+    {
+      "path": "finance_graph_project/docs/THESIS_TOPIC_RU.md",
+      "bytes": 1398,
+      "sha256": "9a2828f73aca08f868845750afa7e003345605f3540cc900c92ee39ba6ff17ba"
+    },
+    {
+      "path": "finance_graph_project/NIR3_PROGRESS.md",
+      "bytes": 19932,
+      "sha256": "90a1b18c6b4185a2efb627290a7ae29f788f4f221e8ddcef5684d49b5500597e"
+    },
+    {
+      "path": "finance_graph_project/NIR3_START.md",
+      "bytes": 1867,
+      "sha256": "46a24892c23b5aebfa498f151615fa5b5fd29f83dce9d25c97c9608f916845e4"
+    },
+    {
+      "path": "finance_graph_project/output/reports/Experiment_Protocol_RU.pdf",
+      "bytes": 84965,
+      "sha256": "5cf8aad3d4a4063be6fa8c83bae130fc77a3d7b1f031c8e76d422b067bbfd57c"
+    },
+    {
+      "path": "finance_graph_project/output/reports/NIR3_Quality_Control_Approved_Format_RU.md",
+      "bytes": 14798,
+      "sha256": "54570d465e974cf441235e1fbbf00bc26ee7fbcb1e936c51f51cad634cc53fe1"
+    },
+    {
+      "path": "finance_graph_project/output/reports/NIR3_Quality_Control_Approved_Format_RU.pdf",
+      "bytes": 119166,
+      "sha256": "a40cc376dd1d2ec8f612f0348f75503f435b5e20a4b9064a9449d3dc1337341e"
+    },
+    {
+      "path": "finance_graph_project/output/reports/NIR3_Quality_Control_Final_RU.md",
+      "bytes": 15833,
+      "sha256": "b009260e1d69c06f48e7fbd13179ef00070e86829e60d8fca4eba2607e421988"
+    },
+    {
+      "path": "finance_graph_project/output/reports/NIR3_Quality_Control_Final_RU.pdf",
+      "bytes": 119539,
+      "sha256": "aaab7f6ab4ff1c0609c1f9988ea5c4b53029424b7f48ecc53f44455567b7dfa4"
+    },
+    {
+      "path": "finance_graph_project/output/reports/NIR3_Quality_Control_RU.md",
+      "bytes": 13032,
+      "sha256": "5aed83a9953be1a471e1f334fd5988287cd80172d70cbaf38f01f17c44bbcd1f"
+    },
+    {
+      "path": "finance_graph_project/output/reports/NIR3_Quality_Control_RU.pdf",
+      "bytes": 118224,
+      "sha256": "965853d6239103ba34700e40e4b22f8a8422677a0aaace167c91a32c1bc7c5b8"
+    },
+    {
+      "path": "finance_graph_project/output/reports/NIR3_Report_Final_RU.docx",
+      "bytes": 1427043,
+      "sha256": "12aa43943d8991dfe59be411ffdeceaf4b85e5dac58a313ffce4a2288f4b0b4c"
+    },
+    {
+      "path": "finance_graph_project/output/reports/NIR3_Report_Final_RU.pdf",
+      "bytes": 2245969,
+      "sha256": "8e1b3b1682c4c3134801d8df5b15090b7d739b70a4114adbdd4a536808566283"
+    },
+    {
+      "path": "finance_graph_project/output/reports/NIR3_Report_Updated_RU.docx",
+      "bytes": 1259592,
+      "sha256": "c1067cda39c67f5121678b981097cc7ef8edef22134aecf898694f3b477e82d4"
+    },
+    {
+      "path": "finance_graph_project/output/reports/NIR3_Report_Updated_RU.pdf",
+      "bytes": 2243645,
+      "sha256": "953752f45e5b6d35f6ffc5b8d3de61b1ac27b38e0be68ef551755566b16a96b9"
+    },
+    {
+      "path": "finance_graph_project/output/reports/NIR3_Report_Updated_RU_Approved_Format.docx",
+      "bytes": 1260745,
+      "sha256": "b9b55862aacc5a1251a8202693dcff069b9d25f3a8d88ff72835f138b07f91d4"
+    },
+    {
+      "path": "finance_graph_project/output/reports/NIR3_Report_Updated_RU_Approved_Format.pdf",
+      "bytes": 2243512,
+      "sha256": "3129d5d2c68a96470cd1330dacc5d02ed20bc6c6549b821fafb64e9fde8fb81d"
+    },
+    {
+      "path": "finance_graph_project/pytest.ini",
+      "bytes": 42,
+      "sha256": "6c6ccf864e8f2d2e0223ee8e39bfde660c12435aa37d81e2b14000a6bee15003"
+    },
+    {
+      "path": "finance_graph_project/README.md",
+      "bytes": 15679,
+      "sha256": "16244feaedd8cc04494a34150d1c246cf6f46df765bb03c2106aef95729d36c0"
+    },
+    {
+      "path": "finance_graph_project/references/2_Регламент НИР магистров 27 года выпуска.docx",
+      "bytes": 22460,
+      "sha256": "ae82cbdc755d274d21242df7de32f08359a9c3066b4bb46f3816d268e6bd6f1c"
+    },
+    {
+      "path": "finance_graph_project/references/3_Содержание отчетов по НИР магистров 2027 года выпуска.docx",
+      "bytes": 19654,
+      "sha256": "357d4f86d22a6c37ca02f1df4e1acb3f1cbd664edda4a5b912fe7b3199e22248"
+    },
+    {
+      "path": "finance_graph_project/references/administrative/shablon.docx",
+      "bytes": 16234,
+      "sha256": "637259b5dcd62e9e70eba9bec3444ba5d206867b7170a5104e8e5068ad420d6b"
+    },
+    {
+      "path": "finance_graph_project/references/administrative/ShABLON_zayavlenia_na_temu_VKR_magistra_2027gv.docx",
+      "bytes": 18821,
+      "sha256": "3e55f0c938798e0b7c34bebecaf5d0668ecf9a0ebbe1db5ba5fb71743e3ab927"
+    },
+    {
+      "path": "finance_graph_project/references/NIR-2.pdf",
+      "bytes": 571292,
+      "sha256": "1227f951b043959cfc34352a5984246420e85826dd13e7ee31413dcee3f51f85"
+    },
+    {
+      "path": "finance_graph_project/references/original/ishak-main.zip",
+      "bytes": 81976,
+      "sha256": "1e24fec90d85e199d36982861712b76337111ad762f02a5b8923562fec81194b"
+    },
+    {
+      "path": "finance_graph_project/references/templates/4_Ш_1_1_24 Отчет по НИРМ 1 курс 1 семестр 2025.docx",
+      "bytes": 40550,
+      "sha256": "aac7d67b238729539d749cf5d20150d379a39024b6e4f08c28ffe5f516022e80"
+    },
+    {
+      "path": "finance_graph_project/references/templates/5_Ш_1_2_26 Отчет по НИРМ 1 курс 2 семестр 2026.docx",
+      "bytes": 41103,
+      "sha256": "10025215d0bb59ca09117ec9c1fc69fa52cf6fa9204c045ac115674d7ed0212a"
+    },
+    {
+      "path": "finance_graph_project/requirements-dev.txt",
+      "bytes": 32,
+      "sha256": "0e7d800c45d87cda68e95d462890ae6a7a006b839af6247af7dc55d25aa725dc"
+    },
+    {
+      "path": "finance_graph_project/requirements-lock.txt",
+      "bytes": 1301,
+      "sha256": "1a0cce5aec0179c4f22c2287bfdf7907e3455d9a5d4d29d13b06c60a487c5a2f"
+    },
+    {
+      "path": "finance_graph_project/requirements-report.txt",
+      "bytes": 131,
+      "sha256": "231251f8637c13d46ef5455914401e0dda74d0a3b0bc1ab456f4f3894fb12069"
+    },
+    {
+      "path": "finance_graph_project/requirements.txt",
+      "bytes": 194,
+      "sha256": "5fef1ea2c005c5ac795acd5a7f7ec2e651909c21ef6a9cd470d461c0702b3496"
+    },
+    {
+      "path": "finance_graph_project/src/__init__.py",
+      "bytes": 65,
+      "sha256": "499140f5093980c87d41a528180a136eb1094485f0e7ba864e760efd169002e1"
+    },
+    {
+      "path": "finance_graph_project/src/backtest.py",
+      "bytes": 6259,
+      "sha256": "b9672afb4bfeb56c606a56e7b308421ba2adce513341c262993014d04f03bc47"
+    },
+    {
+      "path": "finance_graph_project/src/correlation.py",
+      "bytes": 1998,
+      "sha256": "33ca4e33af941ca5c4e7a54aed56e873608e3f8db0cb56762ffa8899e2285cd7"
+    },
+    {
+      "path": "finance_graph_project/src/data_cleaning.py",
+      "bytes": 4162,
+      "sha256": "42c74f4ea28b482b3cf56278ee5ec4327b15a5caaa3bc37e943fbee737b770fa"
+    },
+    {
+      "path": "finance_graph_project/src/data_loader.py",
+      "bytes": 5116,
+      "sha256": "1d8482852651ad1c0f9e6dc84dd6677a61e95c14be0a3d2485250bf13ed3291c"
+    },
+    {
+      "path": "finance_graph_project/src/dynamic_graph.py",
+      "bytes": 5993,
+      "sha256": "367ef73ce22418a3ace265265cc3a58957ff1f9b47d96c1152d05320fb9c0f0c"
+    },
+    {
+      "path": "finance_graph_project/src/dynamic_ui.py",
+      "bytes": 6855,
+      "sha256": "e30f61f5cfde7f2251751b27954d2783c8d247edfb72a9380a0962c6d81cf217"
+    },
+    {
+      "path": "finance_graph_project/src/graph_portfolio.py",
+      "bytes": 6070,
+      "sha256": "221111a1af90c2e03fe392ea5f7355a978402cf895495ab35257783376f782b3"
+    },
+    {
+      "path": "finance_graph_project/src/graph_viz.py",
+      "bytes": 4503,
+      "sha256": "e0b364c70cf8568f623fe172981f80ffc8a7f3f07a3603312dfb86183bf48de3"
+    },
+    {
+      "path": "finance_graph_project/src/i18n.py",
+      "bytes": 12524,
+      "sha256": "728d155a817d432219df50463c2b4e3694881849b58be21035b9ca833693c179"
+    },
+    {
+      "path": "finance_graph_project/src/portfolio.py",
+      "bytes": 8371,
+      "sha256": "1fdf96640f768c3193ffe37e08d029b206276433432dccebd28bc8bd92217a22"
+    },
+    {
+      "path": "finance_graph_project/src/research_ui.py",
+      "bytes": 11006,
+      "sha256": "2a0155db7d1dc7d622c8fd09185f8f6663c5e9accd1ef48798b01c2cd35c855b"
+    },
+    {
+      "path": "finance_graph_project/tests/test_app.py",
+      "bytes": 1997,
+      "sha256": "7112c07aa595bc6a90e97bdc0c51f021511445b0ac11729ec5a0b4d457ae992c"
+    },
+    {
+      "path": "finance_graph_project/tests/test_backtest.py",
+      "bytes": 4648,
+      "sha256": "d731711e39db09792f5fbe21c80dd9377ce54d5341569700df8a87d27bbaa994"
+    },
+    {
+      "path": "finance_graph_project/tests/test_dynamic_graph.py",
+      "bytes": 3573,
+      "sha256": "4b1fa080be608f388f8db856c7a06d27fc8aff30d32dce73e5ca332f4bad7d8e"
+    },
+    {
+      "path": "finance_graph_project/tests/test_existing_features.py",
+      "bytes": 3364,
+      "sha256": "2be2b69732b213d5f2446b775d083e19f0b697ff7e078a3139cf04a1fdfea486"
+    },
+    {
+      "path": "finance_graph_project/tests/test_graph_portfolio.py",
+      "bytes": 4504,
+      "sha256": "c5aa8a14e588fcd41eeb2730776ea72bf1d714d5ac68e4af2d88c7c63fb7e582"
+    },
+    {
+      "path": "finance_graph_project/tools/approved_report_format.py",
+      "bytes": 5909,
+      "sha256": "b9739c4be96b32e761be921cb7cb2151d9f20e17ca146151624ddb90e92d8cdc"
+    },
+    {
+      "path": "finance_graph_project/tools/build_figures.py",
+      "bytes": 102,
+      "sha256": "55b99b2e8b330a932dc9ff03eb6c315500d2a6b5dd95e7f9c08e75bf88deedfa"
+    },
+    {
+      "path": "finance_graph_project/tools/build_report.py",
+      "bytes": 10598,
+      "sha256": "842a7e146ac59c74624f9bb35297a6dee461d2658cef744f8624d2b5e2537078"
+    },
+    {
+      "path": "finance_graph_project/tools/build_report_diagrams.py",
+      "bytes": 9505,
+      "sha256": "2355a4ade9a78452431aa748b20da82e9c5d9e3e3b187964e5c3707f29d047a6"
+    },
+    {
+      "path": "finance_graph_project/tools/build_updated_report.py",
+      "bytes": 18034,
+      "sha256": "9d9b364ca9c0369fad957d95dbf5761c5f0bb6712fef0b598502e114eab032af"
+    },
+    {
+      "path": "finance_graph_project/tools/check_approved_format.py",
+      "bytes": 4015,
+      "sha256": "0ef2c0efb502bfd8908bc48c326d0c2b5417009211bd5d1a67194604849c8440"
+    },
+    {
+      "path": "finance_graph_project/tools/check_title_revision.py",
+      "bytes": 3088,
+      "sha256": "11163fd10aaf5336e5f9ea16ef7cc5f2936faaf545af0ae0460c12e59a3b0d99"
+    },
+    {
+      "path": "finance_graph_project/tools/check_updated_report.py",
+      "bytes": 7028,
+      "sha256": "316a1e6be3badb63657e46890f63b269dd8f0b74d65b6712b315d821b91bb467"
+    },
+    {
+      "path": "finance_graph_project/tools/improve_report_content.py",
+      "bytes": 59259,
+      "sha256": "e1996fb13202fa6bb98af378768828799f95d38f57bb391a0f4c9ee3d9cc1b01"
+    },
+    {
+      "path": "finance_graph_project/tools/map_report_pages.py",
+      "bytes": 1558,
+      "sha256": "71a5aae6994db57c5d53915c68e5fd854c518bae90e7f8d7afbf59bd08ac4742"
+    },
+    {
+      "path": "finance_graph_project/tools/market_probe.py",
+      "bytes": 1163,
+      "sha256": "69167138833d00b2c9dff3be8a6a6b563c6b04e67c416304c13e45e25450aba9"
+    },
+    {
+      "path": "finance_graph_project/tools/package_project.py",
+      "bytes": 3939,
+      "sha256": "1084fd2eeec949adf41206fbc6be502a9fe62ec088939a20015957174982f9a8"
+    },
+    {
+      "path": "finance_graph_project/tools/read_references.py",
+      "bytes": 1584,
+      "sha256": "6ab7ee11016e5962b715aa9749f09c23f787164334843c0583080c55d4491542"
+    },
+    {
+      "path": "finance_graph_project/tools/report_equations.py",
+      "bytes": 4887,
+      "sha256": "c79dd3bdb205f15dc9058996ba2bdd9a52f1a2ac2c2ae874d769a27804cbccc0"
+    },
+    {
+      "path": "finance_graph_project/tools/report_title_revision.py",
+      "bytes": 1913,
+      "sha256": "6a808fb1e343f43774bb78a76815d7af7e5d6e1b4cc02cc671a21fc306357318"
+    },
+    {
+      "path": "finance_graph_project/tools/run_evaluation.py",
+      "bytes": 2288,
+      "sha256": "3f41ac195d0b5a126fb021426f3d1938f6ce1dac49ec4acf1b7073068c4c0f71"
+    },
+    {
+      "path": "finance_graph_project/tools/write_report_qc.py",
+      "bytes": 18469,
+      "sha256": "0f1749ce64c82d703c7095a9bcea5311423c38dd360906e42aa2c52e3e73ae68"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1761,
+      "sha256": "be584e2333206270918bd25de4c228ecc92e6c636df90eb590b94632313b9c50"
+    },
+    {
+      "path": "reports/NIR3_хайдар исхак.docx",
+      "bytes": 1427057,
+      "sha256": "fec7e24b6a054c7aa87f2977983ec88e1037a6124d327c08a43d3f53bf9e06c4"
+    },
+    {
+      "path": "reports/NIR3_хайдар исхак.pdf",
+      "bytes": 2263377,
+      "sha256": "fefa6babd25fbfdf7bcef291ca0974b244d6ba14d22453079c3d28d7a93f7826"
+    },
+    {
+      "path": "reports/REPORT_STATUS_RU.md",
+      "bytes": 2060,
+      "sha256": "6ce1bc3c11025b0ab8d1a6d8a27272f17690169efe98b2069841e2407d6f0899"
+    }
+  ]
+}

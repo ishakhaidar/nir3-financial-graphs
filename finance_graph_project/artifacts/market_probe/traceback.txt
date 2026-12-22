@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "C:\Users\ishak\Documents\ChatGPT\нир-3\finance_graph_project\tools\market_probe.py", line 16, in <module>
+    prices, returns, failed = load_stock_data(result['tickers'], date(2024,1,1), date(2024,7,1))
+                              ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ishak\Documents\ChatGPT\нир-3\finance_graph_project\src\data_loader.py", line 92, in load_stock_data
+    raise TickerLoadError(
+    ...<2 lines>...
+    )
+src.data_loader.TickerLoadError: No valid data for tickers: AAPL, MSFT
